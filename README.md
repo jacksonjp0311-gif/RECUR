@@ -24,3 +24,13 @@ Review mathematical candidates independently, distinguish acquisition from repea
 experiments/: original scripts and synthetic results.
 
 The standalone CLI: python recur.py sum_squares 494. It emits a named RECUR mathematical result receipt. Run python test_recur.py to check the bounded operations. It does not alter Perci or register as an agent tool.
+
+## RECUR 0.2.0: certificate library and math-only MCP experiment
+
+The standalone Python implementation now supports integer power sums for exponents 1 through 8. It validates supplied rational polynomial coefficients by proving P(0)=0 and P(n)-P(n-1)=n^p coefficient by coefficient. An explicit human-operated review command stores only valid identities in SQLite. Each query records a named result receipt; a missing identity returns a miss, not an invented result. No external command execution, policy decisions, autonomous actions, or model training are included.
+
+Example: python math_library.py --db math.db review 2 0 1/6 1/2 1/3
+Then: python math_library.py --db math.db query 2 100
+Run the experimental stdio endpoint with python math_mcp.py --db math.db. It exposes only recur_power_sum. This endpoint was tested by a local protocol client; live Codex integration has not been tested or installed.
+
+Tests: python -B test_math_library.py; python -B test_math_mcp.py; python -B test_recur.py. The acquisition test verifies cold miss, supplied candidate admission, reopen, 100 fresh results, rejection of a false formula and an unknown power miss. This is independent of Perci at runtime. Candidate generation remains human-supplied; no token or inference savings are claimed. The earlier experiments used Perci (MIT OR Apache-2.0, James Paul Jackson) as a separate verifier; this implementation is newly written, not a clone of its source or policy engine.
