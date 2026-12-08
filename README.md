@@ -22,3 +22,5 @@ Review mathematical candidates independently, distinguish acquisition from repea
 ## Contents
 
 experiments/: original scripts and synthetic results.
+
+The standalone CLI: python recur.py sum_squares 494. It emits a named RECUR mathematical result receipt. Run python test_recur.py to check the bounded operations. It does not alter Perci or register as an agent tool.
