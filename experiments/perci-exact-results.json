@@ -1,0 +1,81 @@
+{
+  "fresh_perci_checks": 12,
+  "exact_matches": 12,
+  "wall_seconds": 0.37046680005732924,
+  "median_engine_us": 91.0,
+  "receipts": [
+    {
+      "n": 3155,
+      "value": 10473293830,
+      "receipt": "70214978418b84ea87eeb564552358beb141e7e1b6e24930cd6cbb8cacae27c8",
+      "elapsed_us": 99
+    },
+    {
+      "n": 4036,
+      "value": 21922678206,
+      "receipt": "747e3d2d891078c64e3e74dec9309a040ca96fefb69d5e3300178d9dbceda7a7",
+      "elapsed_us": 69
+    },
+    {
+      "n": 4641,
+      "value": 33331419121,
+      "receipt": "6a90ee7422cc8c200c65e75cee390d77d3d9fca23ebb07d9869228767646a310",
+      "elapsed_us": 98
+    },
+    {
+      "n": 4813,
+      "value": 37175915219,
+      "receipt": "1ecd17a32aed03df59430ea89f12077976dd5284624d0f390466e3b14a5817de",
+      "elapsed_us": 83
+    },
+    {
+      "n": 2272,
+      "value": 3911923920,
+      "receipt": "85aab8ac98807504efdb35497f621c36251f7101d08cd0754ba6051a80c26f4c",
+      "elapsed_us": 95
+    },
+    {
+      "n": 1772,
+      "value": 1856254170,
+      "receipt": "4e034b707b83ce79cf8c733567b560f56a5b1b09c8cfd52a63c4cf896809d672",
+      "elapsed_us": 101
+    },
+    {
+      "n": 3293,
+      "value": 11908354059,
+      "receipt": "64ec42c87bb9a787153ffc7243310fb39b7e09d6fdfc0c0c8677a7a533f81208",
+      "elapsed_us": 80
+    },
+    {
+      "n": 2695,
+      "value": 6528249420,
+      "receipt": "4024f38a403991d24be66a92da1cf89eb16ec3b67de74d65f5e63ae2e8d9aeab",
+      "elapsed_us": 87
+    },
+    {
+      "n": 3620,
+      "value": 15819195470,
+      "receipt": "2e024269bae25e01cdd966eb4b24df8d23de2e361274f88bb70ab09c115d3aa8",
+      "elapsed_us": 95
+    },
+    {
+      "n": 1659,
+      "value": 1523387810,
+      "receipt": "78f3be2854a1b092bebc1ae11027a0483cce0b5014714dbe7226e2fe1a6c4cf8",
+      "elapsed_us": 83
+    },
+    {
+      "n": 3179,
+      "value": 10714088330,
+      "receipt": "4474b23e00cb997e3d2d3a2f54cff2c3783a2ea89f443d569f061276c194a81e",
+      "elapsed_us": 103
+    },
+    {
+      "n": 2448,
+      "value": 4893043224,
+      "receipt": "8fe9548032ad61bb79b7a0345609e741fd0091a2e0c9a3698b5f267f4e502a65",
+      "elapsed_us": 85
+    }
+  ],
+  "scope": "arithmetic CLI integration only, no model calls, no live policy changes; no token savings measured"
+}

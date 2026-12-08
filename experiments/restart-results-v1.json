@@ -1,0 +1,10 @@
+{
+  "fresh_correct": 90,
+  "abstentions": 4,
+  "load_ms": 16.5717,
+  "reuse_ms": 0.0575,
+  "cold_ms": 59.2412,
+  "library_bytes": 428,
+  "model_calls": 0,
+  "scope": "standalone predefined identities, not agent integration or learned discovery; no token comparison"
+}

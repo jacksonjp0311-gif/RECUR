@@ -1,0 +1,23 @@
+[
+  {
+    "id": "sum_squares",
+    "version": 1,
+    "domain": "integer 0..100000",
+    "checks": 101,
+    "status": "experimental"
+  },
+  {
+    "id": "sum_integers",
+    "version": 1,
+    "domain": "integer 0..100000",
+    "checks": 101,
+    "status": "experimental"
+  },
+  {
+    "id": "sum_cubes",
+    "version": 1,
+    "domain": "integer 0..100000",
+    "checks": 101,
+    "status": "experimental"
+  }
+]

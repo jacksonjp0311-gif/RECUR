@@ -1,0 +1,11 @@
+{
+  "queries": 200,
+  "distinct": 100,
+  "correct_each": 200,
+  "median_ms": {
+    "cold": 100.0181,
+    "cache": 53.5358,
+    "formula": 0.0752
+  },
+  "scope": "synthetic CPU arithmetic only; no model tokens measured; candidate supplied, not discovered; persistence overhead excluded from timing"
+}
