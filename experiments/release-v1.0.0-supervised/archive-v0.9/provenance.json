@@ -1,0 +1,11 @@
+{
+  "source_checkpoint": "experiments/release-candidate-v0.8",
+  "repository_head": "5def79370e4841915ed019095aa0c19b5278db74",
+  "working_tree_at_build": "dirty; existing historical research artifacts and v0.9 candidate files are uncommitted",
+  "v09_db_branch": "byte-identical to v0.8 research-db at branch checkpoint; five reviewed procedure records and two v0.9 provenance records were then admitted after explicit isolated approval",
+  "temporary_registration": "recur_research_v09 added for fresh Codex qualification and removed afterwards; existing Perci and recur_math entries remain registered",
+  "authorization": "no authorization setting commands or changes",
+  "live_database_incident": "two query event rows from unintended live tool selections were backed up to v0.9 evidence and removed; no pre-run file snapshot exists, so byte-for-byte restoration cannot be confirmed",
+  "historical_receipts": "v0.8 package verified against its 36-file manifest; 12 v0.8 lifecycle receipts verified under backward-compatible v2 hashing without rewriting",
+  "scope": "supervised local research candidate; no deployment or publication"
+}

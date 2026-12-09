@@ -1,0 +1,45 @@
+test_exact_bounds (test_interval_certificate.Interval.test_exact_bounds) ... ok
+test_invalid (test_interval_certificate.Interval.test_invalid) ... ok
+test_acquisition (test_inverse_library.Inverse.test_acquisition) ... ok
+test_acquisition (test_math_library.Tests.test_acquisition) ... ok
+test_stdio (test_math_mcp.Protocol.test_stdio) ... ok
+test_fresh_process (test_math_mcp_research.IntegratedMathTest.test_fresh_process) ... ok
+test_eight_bounded_tools (test_math_mcp_research_v05.V05Mcp.test_eight_bounded_tools) ... ok
+test_all_eight_tools_discover_and_route_without_admission (test_math_mcp_research_v06.V06Mcp.test_all_eight_tools_discover_and_route_without_admission) ... ok
+test_invalid_or_unknown_operation_rejected (test_math_mcp_research_v06.V06Mcp.test_invalid_or_unknown_operation_rejected) ... ok
+test_admitted_fixture_is_retrievable_through_fresh_stdio_process (test_math_mcp_research_v07.V07Mcp.test_admitted_fixture_is_retrievable_through_fresh_stdio_process) ... ok
+test_invalid_unknown_operation_and_out_of_scope (test_math_mcp_research_v07.V07Mcp.test_invalid_unknown_operation_and_out_of_scope) ... ok
+test_nine_tool_discovery_p4_query_interpolation_miss (test_math_mcp_research_v07.V07Mcp.test_nine_tool_discovery_p4_query_interpolation_miss) ... ok
+test_duplicate_malformed_out_of_scope_and_unknown_operations (test_math_mcp_research_v08.V08Mcp.test_duplicate_malformed_out_of_scope_and_unknown_operations) ... ok
+test_nine_tool_discovery_versioned_miss_and_fixture_hit (test_math_mcp_research_v08.V08Mcp.test_nine_tool_discovery_versioned_miss_and_fixture_hit) ... ok
+test_javascript_bigint_roundtrip (test_math_mcp_research_v09.ExactReceiptV09.test_javascript_bigint_roundtrip) ... ok
+test_mcp_v3_exact_integer_result (test_math_mcp_research_v09.ExactReceiptV09.test_mcp_v3_exact_integer_result) ... ok
+test_python_canonical_roundtrips (test_math_mcp_research_v09.ExactReceiptV09.test_python_canonical_roundtrips) ... ok
+test_real_v08_receipt_bytes_remain_verifiable (test_math_mcp_research_v09.ExactReceiptV09.test_real_v08_receipt_bytes_remain_verifiable) ... ok
+test_review_revision_persists_and_revoke_deactivates (test_math_mcp_research_v09.ExactReceiptV09.test_review_revision_persists_and_revoke_deactivates) ... ok
+test_v09_discovery_and_versioned_initialize (test_math_mcp_research_v09.ExactReceiptV09.test_v09_discovery_and_versioned_initialize) ... ok
+test_interval (test_math_reference.Reference.test_interval) ... ok
+test_matrix (test_math_reference.Reference.test_matrix) ... ok
+test_polynomial (test_math_reference.Reference.test_polynomial) ... ok
+test_scope (test_math_reference.Reference.test_scope) ... ok
+test_stats (test_math_reference.Reference.test_stats) ... ok
+test_derivative_review_reject_revoke_restart (test_polynomial_calculus.CalculusCertificates.test_derivative_review_reject_revoke_restart) ... ok
+test_integral_degree_bound (test_polynomial_calculus.CalculusCertificates.test_integral_degree_bound) ... ok
+test_integral_exact_invalid_miss_restart (test_polynomial_calculus.CalculusCertificates.test_integral_exact_invalid_miss_restart) ... ok
+test_duplicate_invalid_out_of_scope (test_polynomial_interpolation.Interpolation.test_duplicate_invalid_out_of_scope) ... ok
+test_independent_vandermonde_controls (test_polynomial_interpolation.Interpolation.test_independent_vandermonde_controls) ... ok
+test_miss_invalid_candidate_corrected_review_and_restart (test_polynomial_interpolation.Interpolation.test_miss_invalid_candidate_corrected_review_and_restart) ... ok
+test_acquisition (test_polynomial_library.Polynomial.test_acquisition) ... ok
+test_certificate_independent_finite_difference (test_power_sum_v06.V06Candidate.test_certificate_independent_finite_difference) ... ok
+test_clean_database_miss_invalid_candidate_and_correction_stays_unadmitted (test_power_sum_v06.V06Candidate.test_clean_database_miss_invalid_candidate_and_correction_stays_unadmitted) ... ok
+test_review_reject_correction_revoke_re_admit_persists_in_test_fixture (test_power_sum_v06.V06Candidate.test_review_reject_correction_revoke_re_admit_persists_in_test_fixture) ... ok
+test_invalid_distribution_scope (test_probability_moments.ProbabilityCertificates.test_invalid_distribution_scope) ... ok
+test_review_certificate_reject_revoke_restart (test_probability_moments.ProbabilityCertificates.test_review_certificate_reject_revoke_restart) ... ok
+test_zero_weight_outcome_not_in_probability_support (test_probability_moments.ProbabilityCertificates.test_zero_weight_outcome_not_in_probability_support) ... ok
+test_lifecycle (test_reviewed_power_library.ReviewLifecycle.test_lifecycle) ... ok
+
+----------------------------------------------------------------------
+Ran 39 tests in 3.709s
+
+OK
+305 checks passed

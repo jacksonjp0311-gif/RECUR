@@ -1,0 +1,261 @@
+{
+  "panel_id": "RECUR-V10-ISOLATED-9-TOOL-HELDOUT",
+  "panel_sha256": "d7b1f8bd9036f65f2eb4cba34b12887ef216a8e70bab1f94ec7484cf6170c5a1",
+  "session_id": "01a25a22-3fd6-7eb2-8d24-b0a632981ae3",
+  "model": "gpt-6-luna",
+  "receipt_count": 9,
+  "cases": [
+    {
+      "case_id": "V10-01",
+      "tool": "recur_power_sum",
+      "receipt": {
+        "schema": "recur.math.v3",
+        "version": "1.0.0-rc1",
+        "operation": "reviewed_power_query",
+        "status": "pass",
+        "power": "4",
+        "n": "349",
+        "value": "1042948666655",
+        "revision": "626aafbfb9b76f3e5c0883d60c95baa8e87b3dfb8d78d6c5fa2dd486ef7b7f29",
+        "receipt_sha256": "0e2d07273e44f558c4015390d1f7cba4abd268d70c5d5e75a5301b89f006ec46"
+      },
+      "receipt_hash_valid": true,
+      "exact_control_pass": true,
+      "active_revision_pass": true,
+      "pass": true
+    },
+    {
+      "case_id": "V10-02",
+      "tool": "recur_polynomial",
+      "receipt": {
+        "schema": "recur.math.v3",
+        "version": "1.0.0-rc1",
+        "operation": "polynomial_evaluate",
+        "status": "pass",
+        "coefficients": [
+          "-1",
+          "0",
+          "1"
+        ],
+        "x": "13/4",
+        "value": "153/16",
+        "elapsed_ns": 1004700,
+        "revision": "1c21016ff11f29911aab3725404db146d62de6018615805a291ef4c14de0d1f2",
+        "receipt_sha256": "2c5fa5cb2c954bb31f0c463784031764b4a19d525ba9693664a29156dc3e0fa0"
+      },
+      "receipt_hash_valid": true,
+      "exact_control_pass": true,
+      "active_revision_pass": true,
+      "pass": true
+    },
+    {
+      "case_id": "V10-03",
+      "tool": "recur_linear_solve",
+      "receipt": {
+        "schema": "recur.math.v3",
+        "version": "1.0.0-rc1",
+        "operation": "linear_solve",
+        "status": "pass",
+        "matrix": [
+          [
+            "2",
+            "1"
+          ],
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "rhs": [
+          "-2/7",
+          "9/5"
+        ],
+        "value": [
+          "-73/35",
+          "136/35"
+        ],
+        "elapsed_ns": 1168100,
+        "revision": "63fee6790c8af4e65f8fb5a4c11dc5db7f6b8934797b78bf50118e3f210781bd",
+        "receipt_sha256": "61bb9e2d33cdc15303af1372cb3af05511c34121f169a76254d6b51c6edbad40"
+      },
+      "receipt_hash_valid": true,
+      "exact_control_pass": true,
+      "active_revision_pass": true,
+      "pass": true
+    },
+    {
+      "case_id": "V10-04",
+      "tool": "recur_sqrt_bound",
+      "receipt": {
+        "schema": "recur.math.v3",
+        "version": "1.0.0-rc1",
+        "operation": "sqrt_interval",
+        "status": "pass",
+        "x": "441/100",
+        "lower": "21/10",
+        "upper": "21/10",
+        "width": "0",
+        "elapsed_ns": 229500,
+        "receipt_sha256": "53850c0bbb43a2afdf93d6e1ad90e939be41c427a95f9604faa5f1c321d7062d"
+      },
+      "receipt_hash_valid": true,
+      "exact_control_pass": true,
+      "active_revision_pass": null,
+      "pass": true
+    },
+    {
+      "case_id": "V10-05",
+      "tool": "recur_statistics",
+      "receipt": {
+        "schema": "recur.math.v3",
+        "version": "1.0.0-rc1",
+        "operation": "descriptive_statistics",
+        "status": "pass",
+        "value": {
+          "count": "4",
+          "mean": "1/2",
+          "population_variance": "53/100",
+          "min": "-3/5",
+          "max": "7/5"
+        },
+        "elapsed_ns": 305300,
+        "receipt_sha256": "188a7564c12f99a88ccb4faf11b586cf8d478f97a1ad08358cd42a78fc9b22d2"
+      },
+      "receipt_hash_valid": true,
+      "exact_control_pass": true,
+      "active_revision_pass": null,
+      "pass": true
+    },
+    {
+      "case_id": "V10-06",
+      "tool": "recur_polynomial_derivative",
+      "receipt": {
+        "schema": "recur.math.v3",
+        "version": "1.0.0-rc1",
+        "operation": "polynomial_derivative",
+        "status": "pass",
+        "coefficients": [
+          "1",
+          "2",
+          "3"
+        ],
+        "derivative": [
+          "2",
+          "6"
+        ],
+        "revision": "f3160b4dda86fa9440f8790c8eb6778d77c80d5e06beeaa2f7d6fdf7818ada4a",
+        "elapsed_ns": 1007700,
+        "receipt_sha256": "3e879672e2e9661e8c99f1d1dbb10bafd5ee5e7aec9df74fa2685b9ef79f56d6"
+      },
+      "receipt_hash_valid": true,
+      "exact_control_pass": true,
+      "active_revision_pass": true,
+      "pass": true
+    },
+    {
+      "case_id": "V10-07",
+      "tool": "recur_rational_integral",
+      "receipt": {
+        "schema": "recur.math.v3",
+        "version": "1.0.0-rc1",
+        "operation": "rational_polynomial_integral",
+        "status": "pass",
+        "coefficients": [
+          "1",
+          "2",
+          "3"
+        ],
+        "lower": "-1",
+        "upper": "2",
+        "value": "15",
+        "revision": "03b2b2534535ccc8f5d74384e503ef44e223ece058de9b379bd87c40b85dab18",
+        "elapsed_ns": 1221600,
+        "receipt_sha256": "e5d3c602fc02ba549ae52f3116b971ad52f851991a495ff56050db1811ab4ffd"
+      },
+      "receipt_hash_valid": true,
+      "exact_control_pass": true,
+      "active_revision_pass": true,
+      "pass": true
+    },
+    {
+      "case_id": "V10-08",
+      "tool": "recur_probability_moments",
+      "receipt": {
+        "schema": "recur.math.v3",
+        "version": "1.0.0-rc1",
+        "operation": "probability_moments",
+        "status": "pass",
+        "values": [
+          "0",
+          "1",
+          "2"
+        ],
+        "weights": [
+          "1/6",
+          "1/2",
+          "1/3"
+        ],
+        "certificate": {
+          "total_probability": "1",
+          "expectation": "7/6",
+          "second_moment": "11/6",
+          "variance": "17/36",
+          "minimum": "0",
+          "maximum": "2"
+        },
+        "revision": "b70a23d7a26932ab3888801d84927483dd2c707bfb232621f8036de82515ac4f",
+        "elapsed_ns": 1020000,
+        "receipt_sha256": "51e95824cda4e0b61b0a91d97d8207ce3feca8e82bc043e5ad4db33e066f3f66"
+      },
+      "receipt_hash_valid": true,
+      "exact_control_pass": true,
+      "active_revision_pass": true,
+      "pass": true
+    },
+    {
+      "case_id": "V10-09",
+      "tool": "recur_rational_polynomial_interpolate",
+      "receipt": {
+        "schema": "recur.math.v3",
+        "version": "1.0.0-rc1",
+        "operation": "rational_polynomial_interpolation",
+        "status": "pass",
+        "nodes": [
+          [
+            "0",
+            "2"
+          ],
+          [
+            "1",
+            "2"
+          ],
+          [
+            "2",
+            "8"
+          ],
+          [
+            "3",
+            "26"
+          ]
+        ],
+        "coefficients": [
+          "2",
+          "-1",
+          "0",
+          "1"
+        ],
+        "degree": "3",
+        "revision": "17c9cbde5e85a963a2be3c545607c1e74865ceb588fe68d1146107638bc5fa2a",
+        "elapsed_ns": 1417700,
+        "receipt_sha256": "7830ac6fb3757c63b7961ccaaf9955d3561be9e9eb35ac7bbbe31ca51df327b6"
+      },
+      "receipt_hash_valid": true,
+      "exact_control_pass": true,
+      "active_revision_pass": true,
+      "pass": true
+    }
+  ],
+  "all_exact": true,
+  "all_receipt_hashes_valid": true,
+  "all_reported_revisions_active": true
+}

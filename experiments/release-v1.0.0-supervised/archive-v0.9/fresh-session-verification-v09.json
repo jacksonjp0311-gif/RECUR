@@ -1,0 +1,37 @@
+{
+  "fresh_unseen_thread": "01a2586e-bccf-7d31-8257-ecae86464e34",
+  "model": "gpt-6-luna",
+  "thread_wall_ms": 53866,
+  "isolated_calls": 9,
+  "correct": 9,
+  "valid_v3_receipts": 9,
+  "active_revision_matches": 7,
+  "tool_marker_ms_by_tool": {
+    "recur_power_sum": 1,
+    "recur_rational_polynomial_interpolate": 2,
+    "recur_linear_solve": 1,
+    "recur_probability_moments": 1,
+    "recur_sqrt_bound": 0,
+    "recur_statistics": 1,
+    "recur_rational_integral": 1,
+    "recur_polynomial_derivative": 1,
+    "recur_polynomial": 1
+  },
+  "token_usage": "unavailable",
+  "initial_fresh_session": {
+    "thread": "01a2586b-51fe-7551-98f5-93ebb21931d1",
+    "duration_ms": 49683,
+    "isolated_tool_calls": 8,
+    "live_recur_power_call_contamination": true,
+    "retained_not_replaced": true,
+    "all_nine_receipt_hashes_valid": 9,
+    "live_power_value_correct": true
+  },
+  "supplemental_fresh_power_session": {
+    "thread": "01a2586d-269b-7593-9e84-cb9dcdfd9940",
+    "duration_ms": 10581,
+    "isolated_receipt_valid": true,
+    "tool_marker_ms": 2
+  },
+  "verdict": "PASS for isolated unseen-input session; initial thread contaminated for power"
+}

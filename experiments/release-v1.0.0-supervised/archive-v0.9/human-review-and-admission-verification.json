@@ -1,0 +1,13 @@
+{
+  "approval_record": "Explicit user message in the v0.9 continuation turn approved all five entries from pending-reviewed-candidates.json for the isolated v0.9 research DB only.",
+  "recheck_method": "independent_candidate_checks.py uses standalone Fraction arithmetic and imports no RECUR evaluator; executed immediately before admission.",
+  "candidate_certificate_checks": 5,
+  "all_pass": true,
+  "admission_receipt_file": "five-candidate-admission-receipts.json",
+  "admission_receipts": 5,
+  "library_v2_receipt_hashes": "PASS",
+  "canonical_v3_receipt_hashes": "PASS",
+  "supplemental_polynomial_inverse_revision_hashes": "PASS",
+  "database_scope": "experiments/release-candidate-v0.9/research-db only",
+  "live_database_admitted_records": 0
+}

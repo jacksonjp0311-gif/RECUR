@@ -1,0 +1,158 @@
+{
+  "version": "0.9.0-rc1",
+  "source_candidate": "v0.8.0-rc1",
+  "v08_manifest": {
+    "files": 36,
+    "mismatches": 0,
+    "verified_before_v09_changes": true,
+    "verified_again_after_v09_changes": true
+  },
+  "admission": {
+    "user_approval": "five candidates approved explicitly for isolated v0.9 only",
+    "candidate_count": 5,
+    "independent_fraction_checks": "PASS",
+    "admission_receipts": 5,
+    "v2_and_v3_admission_hashes_verified": true,
+    "review_provenance_records": 2
+  },
+  "exact_serialization": {
+    "schema": "recur.math.v3",
+    "integer_wire": "canonical decimal string",
+    "fraction_wire": "reduced rational p/q, denominator 1 as decimal string",
+    "python_javascript_roundtrip": "PASS",
+    "tested_integers": [
+      "326603923317252010",
+      "9007199254740993",
+      "100000000000000000000000000000000000001"
+    ],
+    "historical_v2_receipts_verified_without_rewrite": 12
+  },
+  "frozen_panel": {
+    "id": "RECUR-V09-MIXED-9-TOOL",
+    "sha256": "c2736b85fab60bf56ad495e030f62643276b320b32e481fce7ef803b1fc7ca2e",
+    "direct_fresh_process_cases": 9,
+    "correct": 9,
+    "v3_receipts_valid": 9,
+    "active_revision_matches": 7,
+    "independent_controls": 9,
+    "external_batch_latency_ns": 203159100,
+    "second_fresh_process_cases": 9,
+    "second_process_latency_ns": 169117600,
+    "all_second_statuses": "pass"
+  },
+  "misses_and_invalids": {
+    "honest_misses_after_admission": 7,
+    "malformed_tool_calls_rejected": 9,
+    "unknown_tool_rejected": true,
+    "all_isolated_disposable_clones": true,
+    "deterministic_sqrt_and_statistics_honest_miss": "not applicable; these are direct exact calculators"
+  },
+  "fresh_codex_sessions": {
+    "model": "gpt-6-luna",
+    "unseen_panel_id": "RECUR-V09-FRESH-SESSION-9",
+    "unseen_panel_sha256": "2c22f785ec805f4e6a8343935e54b6aed6ac4c5ec52041d6b18a51e0a7963161",
+    "isolated_calls": 9,
+    "exact_correct": 9,
+    "valid_v3_hashes": 9,
+    "active_revision_matches": 7,
+    "thread_wall_ms": 53866,
+    "input_novelty_limit": "derivative reused the reviewed coefficient key; probability moments reused the exact reviewed finite distribution; no cross-key generalization claimed for those two",
+    "first_session": "one of nine calls routed to live recur_math; retained and marked contaminated",
+    "separate_isolated_power_rerun": "PASS",
+    "tokens": "unavailable"
+  },
+  "voluntary_selection": {
+    "neutral_supported_math_prompts": 3,
+    "v09_recur_selected": 0,
+    "legacy_live_recur_selected": 1,
+    "perci_selected": 3,
+    "all_three_answers_exact": true,
+    "unrelated_request_mcp_calls": 0,
+    "verdict": "HOLD for spontaneous RECUR v0.9 adoption; unrelated abstention PASS"
+  },
+  "acquisition_and_cost": {
+    "admission_elapsed_time": "unavailable",
+    "model_tokens": "unavailable",
+    "fresh_session_cost_baseline": "not measured",
+    "efficiency_claim": "none"
+  },
+  "regressions": {
+    "full_repository_tests": 39,
+    "checks_reported": 305,
+    "historical_replays_v04_v08": "PASS",
+    "legacy_v2_receipt_replay": "PASS",
+    "v09_tests": 6
+  },
+  "live_db_incident": {
+    "unexpected_query_receipt_rows": [
+      46,
+      47
+    ],
+    "exact_receipts_preserved": true,
+    "rows_removed": true,
+    "formulas_unchanged": true,
+    "prior_event_rows_verified_unchanged": true,
+    "pre_run_file_snapshot": false,
+    "byte_for_byte_restore": "unverifiable",
+    "verdict": "HOLD for full live database preservation assurance",
+    "restoration_detail": "event count was 47 before cleanup and 45 after; all event rows before 46 and formula rows were verified unchanged; current live file SHA after cleanup is preserved in live-db-restoration.json; original file SHA unavailable",
+    "current_hash_same_since_restoration": true,
+    "current_sha256": "46f605e6026470ad1001545def24076db5c7e8c124384ebe32d08333048dfbf8"
+  },
+  "configuration": {
+    "temporary_v09_registration_removed": true,
+    "Perci_configuration_modified": false,
+    "live_RECUR_configuration_modified": false,
+    "authorization_settings_modified": false
+  },
+  "overall": "Functional isolated RC PASS; supervised v1.0 readiness HOLD for no observed spontaneous v0.9 selection and unprovable live DB byte preservation",
+  "source_repository_head": "5def79370e4841915ed019095aa0c19b5278db74 (working tree dirty; candidate artifacts uncommitted)",
+  "lifecycle_results": {
+    "discovery": "PASS; nine tools exposed through isolated v0.9 server",
+    "acquisition": "PASS; five approved exact records admitted to the isolated DB only; acquisition duration and tokens unavailable",
+    "review": "PASS; explicit user approval recorded and five admission receipts preserved",
+    "retrieval": "PASS; frozen panel 9/9 and fresh Codex session 9/9 with actual MCP calls",
+    "correctness": "PASS; independent exact controls 9/9 direct panel and 9/9 unseen-input fresh Codex panel",
+    "persistence": "PASS; two new MCP processes and separate Codex sessions returned matching active revisions and exact outputs",
+    "generalization": "PARTIAL; varied n/x/RHS/bounds/data/nodes succeeded for seven capabilities; derivative reused exact coefficient key and probability moments reused exact distribution key, so no cross-key generalization is claimed",
+    "voluntary_selection": "HOLD for v0.9; 0/3 neutral math prompts selected its MCP; one selected legacy live RECUR, all three selected Perci",
+    "unrelated_abstention": "PASS; unrelated request used no MCP tools",
+    "efficiency": "HOLD; no matched baseline, token usage unavailable, therefore no net savings claim"
+  },
+  "fresh_session_tool_metrics": {
+    "Codex_model": "gpt-6-luna",
+    "model_turns": 1,
+    "RECUR_calls": 9,
+    "thread_wall_ms": 53866,
+    "Codex_tool_marker_ms_by_tool": {
+      "recur_power_sum": 1,
+      "recur_rational_polynomial_interpolate": 2,
+      "recur_linear_solve": 1,
+      "recur_probability_moments": 1,
+      "recur_sqrt_bound": 0,
+      "recur_statistics": 1,
+      "recur_rational_integral": 1,
+      "recur_polynomial_derivative": 1,
+      "recur_polynomial": 1
+    },
+    "underlying_input_output_reasoning_tokens": "unavailable",
+    "note": "tool marker timings are not full end-to-end model cost"
+  },
+  "mixed_panel_internal_receipt_elapsed_ns": {
+    "recur_power_sum": "not supplied",
+    "recur_polynomial": 1000100,
+    "recur_linear_solve": 428400,
+    "recur_sqrt_bound": 34000,
+    "recur_statistics": 56100,
+    "recur_polynomial_derivative": 337200,
+    "recur_rational_integral": 210700,
+    "recur_probability_moments": 243500,
+    "recur_rational_polynomial_interpolate": 513500
+  },
+  "package_manifest": {
+    "algorithm": "SHA-256",
+    "files": 62,
+    "mismatches": 0,
+    "verification": "PASS via verify_package_v09.py"
+  }
+}

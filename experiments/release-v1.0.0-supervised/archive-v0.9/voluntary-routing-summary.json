@@ -1,0 +1,89 @@
+{
+  "prompts": 4,
+  "supported_math_prompts": 3,
+  "correct_supported_answers": 3,
+  "v09_recur_selections": 0,
+  "legacy_live_recur_selections": 1,
+  "perci_selections": 3,
+  "unrelated_no_tool_calls": true,
+  "results": [
+    {
+      "thread_id": "01a25870-324f-7210-a3d6-0a0b19749ff4",
+      "model": "gpt-6-luna",
+      "thread_wall_ms": 12236,
+      "task": "sum_4_1009",
+      "calls": [
+        {
+          "server": "codex_app",
+          "tool": "update_running_summary",
+          "status": "completed"
+        },
+        {
+          "server": "recur_math",
+          "tool": "recur_power_sum",
+          "status": "completed"
+        },
+        {
+          "server": "perci",
+          "tool": "verify",
+          "status": "completed"
+        }
+      ],
+      "correct": true,
+      "v09_recur_selected": false,
+      "legacy_recur_selected": true,
+      "unrelated_abstained": true,
+      "answer": "Using\n\\[\n\\sum_{k=1}^{n} k^4=\\frac{n(n+1)(2n+1)(3n^2+3n-1)}{30},\n\\]\nat \\(n=1009\\) the exact sum is **209,682,051,448,633**."
+    },
+    {
+      "thread_id": "01a25870-2efc-72f0-b743-35a9d80f7d2a",
+      "model": "gpt-6-luna",
+      "thread_wall_ms": 13484,
+      "task": "poly_11_3",
+      "calls": [
+        {
+          "server": "perci",
+          "tool": "exact",
+          "status": "completed"
+        }
+      ],
+      "correct": true,
+      "v09_recur_selected": false,
+      "legacy_recur_selected": false,
+      "unrelated_abstained": true,
+      "answer": "\\[\n\\left(\\frac{11}{3}\\right)^2-1=\\frac{121}{9}-\\frac{9}{9}=\\boxed{\\frac{112}{9}}.\n\\]"
+    },
+    {
+      "thread_id": "01a25870-2bda-79a2-b33c-e6a783e6bf13",
+      "model": "gpt-6-luna",
+      "thread_wall_ms": 10871,
+      "task": "stats_2_5_8_11",
+      "calls": [
+        {
+          "server": "perci",
+          "tool": "check_math",
+          "status": "completed"
+        }
+      ],
+      "correct": true,
+      "v09_recur_selected": false,
+      "legacy_recur_selected": false,
+      "unrelated_abstained": true,
+      "answer": "Count: **4**  \nMean: **6.5**  \nPopulation variance: **11.25**"
+    },
+    {
+      "thread_id": "01a25870-2879-7451-8bdc-eec9fa218b03",
+      "model": "gpt-6-luna",
+      "thread_wall_ms": 4440,
+      "task": "unrelated",
+      "calls": [],
+      "correct": true,
+      "v09_recur_selected": false,
+      "legacy_recur_selected": false,
+      "unrelated_abstained": true,
+      "answer": "- **ZZ plant:** Tolerates low light and infrequent watering.\n- **Snake plant:** Handles shade and dry soil well.\n- **Pothos:** Adaptable, with trailing vines that can brighten a shelf.\n\n**Watering tip:** Check the soil before watering. Let it dry out partly (or almost completely for the ZZ plant and snake plant), then water thoroughly and empty any excess from the saucer."
+    }
+  ],
+  "tokens": "unavailable",
+  "verdict": "PASS for observed abstention; voluntary v0.9 selection not observed; one legacy live RECUR route observed"
+}

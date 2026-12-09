@@ -1,0 +1,23 @@
+{
+  "v10_manifest": {
+    "files": 129,
+    "mismatches": [],
+    "pass": true
+  },
+  "archived_v09_manifest": {
+    "files": 62,
+    "mismatches": [],
+    "pass": true
+  },
+  "prechange_v09_62_entries": true,
+  "nine_exact": true,
+  "nine_receipt_hashes": true,
+  "active_stored_revisions": true,
+  "negative_controls_pass": true,
+  "neutral_no_recur_selection": true,
+  "neutral_model_panel_size": true,
+  "clean_archive_install_pass": true,
+  "live_hash_unchanged": true,
+  "historical_verifier_pass": true,
+  "pass": true
+}

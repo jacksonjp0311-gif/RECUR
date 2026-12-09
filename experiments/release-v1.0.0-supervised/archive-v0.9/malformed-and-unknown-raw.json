@@ -1,0 +1,122 @@
+{
+  "cases": [
+    {
+      "id": 1,
+      "tool": "recur_power_sum",
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "error": {
+          "code": -32602,
+          "message": "Invalid or unsupported arithmetic query"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "tool": "recur_polynomial",
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "error": {
+          "code": -32602,
+          "message": "Invalid or unsupported arithmetic query"
+        }
+      }
+    },
+    {
+      "id": 3,
+      "tool": "recur_linear_solve",
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 3,
+        "error": {
+          "code": -32602,
+          "message": "Invalid or unsupported arithmetic query"
+        }
+      }
+    },
+    {
+      "id": 4,
+      "tool": "recur_sqrt_bound",
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 4,
+        "error": {
+          "code": -32602,
+          "message": "Invalid or unsupported arithmetic query"
+        }
+      }
+    },
+    {
+      "id": 5,
+      "tool": "recur_statistics",
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 5,
+        "error": {
+          "code": -32602,
+          "message": "Invalid or unsupported arithmetic query"
+        }
+      }
+    },
+    {
+      "id": 6,
+      "tool": "recur_polynomial_derivative",
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 6,
+        "error": {
+          "code": -32602,
+          "message": "Invalid or unsupported arithmetic query"
+        }
+      }
+    },
+    {
+      "id": 7,
+      "tool": "recur_rational_integral",
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 7,
+        "error": {
+          "code": -32602,
+          "message": "Invalid or unsupported arithmetic query"
+        }
+      }
+    },
+    {
+      "id": 8,
+      "tool": "recur_probability_moments",
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 8,
+        "error": {
+          "code": -32602,
+          "message": "Invalid or unsupported arithmetic query"
+        }
+      }
+    },
+    {
+      "id": 9,
+      "tool": "recur_rational_polynomial_interpolate",
+      "response": {
+        "jsonrpc": "2.0",
+        "id": 9,
+        "error": {
+          "code": -32602,
+          "message": "Invalid or unsupported arithmetic query"
+        }
+      }
+    }
+  ],
+  "unrelated_unknown_tool_response": {
+    "jsonrpc": "2.0",
+    "id": 10,
+    "error": {
+      "code": -32602,
+      "message": "Invalid or unsupported arithmetic query"
+    }
+  },
+  "all_invalid_calls_rejected": true,
+  "temporary_database": "disposable clone; original candidate DB not written"
+}

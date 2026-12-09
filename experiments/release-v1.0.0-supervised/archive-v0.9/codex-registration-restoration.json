@@ -1,0 +1,11 @@
+{
+  "temporary_registration": "recur_research_v09",
+  "registered_for_fresh_sessions": true,
+  "removed_after_sessions": true,
+  "after_removal_codex_mcp_list": "codex-registration-after-removal-raw.txt",
+  "temporary_registration_present_after_removal": false,
+  "perci_entry": "<LOCAL_USER_HOME>\\AppData\\Local\\Perci\\app\\bin\\perci.exe; mcp; enabled",
+  "live_recur_entry": "<LOCAL_USER_HOME>\\AppData\\Local\\Programs\\Python\\Python312\\python.exe -B <LOCAL_USER_HOME>\\RECUR\\math_mcp.py --db <LOCAL_USER_HOME>\\AppData\\Local\\RECUR\\math.db; enabled",
+  "authorization_settings_modified": false,
+  "notes": "Temporary MCP registration was removed; server-entry configuration restored. This does not remedy the separate two-event-row write incident documented in live-db-restoration.json."
+}

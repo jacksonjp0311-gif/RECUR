@@ -1,0 +1,43 @@
+{
+  "branch_point": "v0.8 isolated research-db",
+  "database_files_identical_at_checkpoint": true,
+  "files": [
+    {
+      "name": "calculus.db",
+      "v08_sha256": "b14292f3c7767bb0c9fec3d4c1c97f7fde678d2073c203da2422ff6e5e090bb7",
+      "v09_sha256": "b14292f3c7767bb0c9fec3d4c1c97f7fde678d2073c203da2422ff6e5e090bb7",
+      "identical": true
+    },
+    {
+      "name": "interpolation.db",
+      "v08_sha256": "a85448dae220d3082b8b93100ab71ec64ab95b0533454b92ddafdf5fc3823246",
+      "v09_sha256": "a85448dae220d3082b8b93100ab71ec64ab95b0533454b92ddafdf5fc3823246",
+      "identical": true
+    },
+    {
+      "name": "inverse.db",
+      "v08_sha256": "30ca201c8a2c0730a14b1e7008faa99338fe8ef3377a81f3b61f3e7b214c2cbe",
+      "v09_sha256": "30ca201c8a2c0730a14b1e7008faa99338fe8ef3377a81f3b61f3e7b214c2cbe",
+      "identical": true
+    },
+    {
+      "name": "poly.db",
+      "v08_sha256": "4305804e36b884f692cd2c84ab0e55721720f45d94cca6e1f138cb38404ae040",
+      "v09_sha256": "4305804e36b884f692cd2c84ab0e55721720f45d94cca6e1f138cb38404ae040",
+      "identical": true
+    },
+    {
+      "name": "probability.db",
+      "v08_sha256": "90bd67ba1640f9a049ee6fa217d4c014b7aa49dbec0a1dae3f7311cfb50e2e21",
+      "v09_sha256": "90bd67ba1640f9a049ee6fa217d4c014b7aa49dbec0a1dae3f7311cfb50e2e21",
+      "identical": true
+    },
+    {
+      "name": "reviewed-power.db",
+      "v08_sha256": "d394c62cbecceb4483fc3f6a4585df68b137e36895ee4175db605d9e04a022f2",
+      "v09_sha256": "d394c62cbecceb4483fc3f6a4585df68b137e36895ee4175db605d9e04a022f2",
+      "identical": true
+    }
+  ],
+  "live_database_touched": false
+}

@@ -1,0 +1,48 @@
+{
+  "database": "<LOCAL_USER_HOME>\\AppData\\Local\\RECUR\\math.db",
+  "side_effect_events_removed": [
+    46,
+    47
+  ],
+  "removed_receipts": [
+    {
+      "event_id": 46,
+      "body": {
+        "schema": "recur.math.v2",
+        "version": "0.2.0",
+        "operation": "power_sum",
+        "power": 4,
+        "n": 173,
+        "status": "pass",
+        "value": 31442376839,
+        "elapsed_ns": 665000,
+        "receipt_sha256": "6191ace5e90cb4172601b746f2fe5f91ce60b15fcee6826efb1a8db2e7624e94"
+      }
+    },
+    {
+      "event_id": 47,
+      "body": {
+        "schema": "recur.math.v2",
+        "version": "0.2.0",
+        "operation": "power_sum",
+        "power": 4,
+        "n": 1009,
+        "status": "pass",
+        "value": 209682051448633,
+        "elapsed_ns": 728100,
+        "receipt_sha256": "1d8eb3a4155d16731b5a892e052aeb5af3eb5fce407431ff4f9a835c309d6ba2"
+      }
+    }
+  ],
+  "formula_rows_unchanged": true,
+  "all_preexisting_event_rows_unchanged": true,
+  "event_count_before": 47,
+  "event_count_after": 45,
+  "file_sha256_before_restoration": "2d3b655a6d5317a394d0845dd375bdd20564e15191117b9282393be97e5eb8d9",
+  "file_sha256_after_restoration": "46f605e6026470ad1001545def24076db5c7e8c124384ebe32d08333048dfbf8",
+  "exact_file_bytes_restored": "unavailable; no pre-query file snapshot existed",
+  "authorization_or_formula_changes": false,
+  "restoration": "PASS: exact event rows produced by this run removed; earlier records and formula table retained",
+  "current_file_sha256_rechecked_read_only": "46f605e6026470ad1001545def24076db5c7e8c124384ebe32d08333048dfbf8",
+  "unchanged_since_restoration": true
+}

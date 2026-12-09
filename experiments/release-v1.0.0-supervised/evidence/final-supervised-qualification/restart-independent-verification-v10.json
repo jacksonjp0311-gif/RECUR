@@ -1,0 +1,20 @@
+{
+  "session_id": "01a25a2d-1da9-7070-80fc-ed6cf5cca063",
+  "mcp_calls": 1,
+  "receipt": {
+    "schema": "recur.math.v3",
+    "version": "1.0.0-rc1",
+    "operation": "reviewed_power_query",
+    "status": "pass",
+    "power": "4",
+    "n": "353",
+    "value": "1104013007153",
+    "revision": "626aafbfb9b76f3e5c0883d60c95baa8e87b3dfb8d78d6c5fa2dd486ef7b7f29",
+    "receipt_sha256": "9263ac85433176ae43c50f033592fb4c5ab7fa058720a41746ea25170f90b9e1"
+  },
+  "receipt_hash_valid": true,
+  "independent_exact_sum": 1104013007153,
+  "exact_match": true,
+  "active_revision_matches_panel": true,
+  "active_revision": "626aafbfb9b76f3e5c0883d60c95baa8e87b3dfb8d78d6c5fa2dd486ef7b7f29"
+}

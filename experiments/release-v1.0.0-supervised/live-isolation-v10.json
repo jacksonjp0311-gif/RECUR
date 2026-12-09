@@ -1,0 +1,10 @@
+{
+  "database": "<LOCAL_USER_HOME>\\AppData\\Local\\RECUR\\math.db",
+  "campaign_pre_sha256": "46f605e6026470ad1001545def24076db5c7e8c124384ebe32d08333048dfbf8",
+  "campaign_post_sha256": "46f605e6026470ad1001545def24076db5c7e8c124384ebe32d08333048dfbf8",
+  "post_bytes": 24576,
+  "unchanged_during_v1_campaign": true,
+  "access_mode": "read-only SHA-256 only; no live MCP invocation",
+  "timestamp_utc": "2026-12-09T02:17:14.523545+00:00",
+  "historical_incident_note": "Earlier v0.9 incident remains documented; previous evidence lacks a pre-run byte snapshot and cannot prove byte-for-byte restoration across that incident."
+}

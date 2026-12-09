@@ -1,0 +1,12 @@
+{
+  "independent_method": "standalone Fraction arithmetic; no RECUR library code imported; no database writes",
+  "candidate_checks": [
+    "polynomial convolution plus rational evaluation",
+    "two-sided matrix multiplication and exact held-out solve",
+    "direct power-rule differentiation",
+    "antiderivative derivative identity plus exact endpoint difference",
+    "direct weighted expectation, second moment, variance and support"
+  ],
+  "all_pass": true,
+  "approval": "pending explicit user review"
+}

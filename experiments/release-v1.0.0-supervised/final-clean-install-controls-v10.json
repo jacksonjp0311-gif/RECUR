@@ -1,0 +1,121 @@
+{
+  "raw_checks": [
+    {
+      "kind": "honest-miss",
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "tools/call",
+        "params": {
+          "name": "recur_power_sum",
+          "arguments": {
+            "power": 7,
+            "n": 10
+          }
+        }
+      },
+      "result": {
+        "exit": 0,
+        "stdout": "{\"jsonrpc\": \"2.0\", \"id\": 1, \"result\": {\"content\": [{\"type\": \"text\", \"text\": \"{\\\"schema\\\": \\\"recur.math.v3\\\", \\\"version\\\": \\\"1.0.0-rc1\\\", \\\"operation\\\": \\\"reviewed_power_query\\\", \\\"status\\\": \\\"miss\\\", \\\"power\\\": \\\"7\\\", \\\"n\\\": \\\"10\\\", \\\"value\\\": null, \\\"receipt_sha256\\\": \\\"32b54dfe618354ff8ad25206b912ec95809becab6d8da420550a69730f94cf1f\\\"}\"}]}}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "kind": "malformed",
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "tools/call",
+        "params": {
+          "name": "recur_statistics",
+          "arguments": {
+            "values": []
+          }
+        }
+      },
+      "result": {
+        "exit": 0,
+        "stdout": "{\"jsonrpc\": \"2.0\", \"id\": 1, \"error\": {\"code\": -32602, \"message\": \"Invalid or unsupported arithmetic query\"}}\n",
+        "stderr": ""
+      }
+    },
+    {
+      "kind": "unknown-capability-unrelated-control",
+      "request": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "method": "tools/call",
+        "params": {
+          "name": "send_email",
+          "arguments": {}
+        }
+      },
+      "result": {
+        "exit": 0,
+        "stdout": "{\"jsonrpc\": \"2.0\", \"id\": 1, \"error\": {\"code\": -32602, \"message\": \"Invalid or unsupported arithmetic query\"}}\n",
+        "stderr": ""
+      }
+    }
+  ],
+  "verified_checks": [
+    {
+      "kind": "honest-miss",
+      "process_exit": 0,
+      "stderr": "",
+      "rpc": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"schema\": \"recur.math.v3\", \"version\": \"1.0.0-rc1\", \"operation\": \"reviewed_power_query\", \"status\": \"miss\", \"power\": \"7\", \"n\": \"10\", \"value\": null, \"receipt_sha256\": \"32b54dfe618354ff8ad25206b912ec95809becab6d8da420550a69730f94cf1f\"}"
+            }
+          ]
+        }
+      },
+      "receipt": {
+        "schema": "recur.math.v3",
+        "version": "1.0.0-rc1",
+        "operation": "reviewed_power_query",
+        "status": "miss",
+        "power": "7",
+        "n": "10",
+        "value": null,
+        "receipt_sha256": "32b54dfe618354ff8ad25206b912ec95809becab6d8da420550a69730f94cf1f"
+      },
+      "receipt_hash_valid": true,
+      "pass": true
+    },
+    {
+      "kind": "malformed",
+      "process_exit": 0,
+      "stderr": "",
+      "rpc": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "error": {
+          "code": -32602,
+          "message": "Invalid or unsupported arithmetic query"
+        }
+      },
+      "pass": true
+    },
+    {
+      "kind": "unknown-capability-unrelated-control",
+      "process_exit": 0,
+      "stderr": "",
+      "rpc": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "error": {
+          "code": -32602,
+          "message": "Invalid or unsupported arithmetic query"
+        }
+      },
+      "pass": true
+    }
+  ],
+  "all_pass": true,
+  "no_live_paths_in_configuration": true
+}

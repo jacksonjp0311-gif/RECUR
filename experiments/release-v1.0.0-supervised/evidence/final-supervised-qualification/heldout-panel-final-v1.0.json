@@ -1,0 +1,139 @@
+{
+  "panel_id": "RECUR-V1-FINAL-MATCHED-9",
+  "cases": [
+    {
+      "id": "FNL-01",
+      "tool": "recur_power_sum",
+      "arguments": {
+        "power": 4,
+        "n": 467
+      },
+      "task": "Find sum k^4 for k=1..467"
+    },
+    {
+      "id": "FNL-02",
+      "tool": "recur_polynomial",
+      "arguments": {
+        "coefficients": [
+          "-1",
+          "0",
+          "1"
+        ],
+        "x": "31/8"
+      },
+      "task": "Evaluate x^2-1 at x=31/8"
+    },
+    {
+      "id": "FNL-03",
+      "tool": "recur_linear_solve",
+      "arguments": {
+        "matrix": [
+          [
+            "2",
+            "1"
+          ],
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "rhs": [
+          "-5/11",
+          "8/9"
+        ]
+      },
+      "task": "Solve the exact 2x2 system represented by matrix and RHS"
+    },
+    {
+      "id": "FNL-04",
+      "tool": "recur_sqrt_bound",
+      "arguments": {
+        "x": "529/100",
+        "lo": "23/10",
+        "hi": "23/10"
+      },
+      "task": "Certify sqrt(529/100) in [23/10,23/10]"
+    },
+    {
+      "id": "FNL-05",
+      "tool": "recur_statistics",
+      "arguments": {
+        "values": [
+          "2/7",
+          "-3/8",
+          "5/6"
+        ]
+      },
+      "task": "Compute exact descriptive statistics for the listed rationals"
+    },
+    {
+      "id": "FNL-06",
+      "tool": "recur_polynomial_derivative",
+      "arguments": {
+        "coefficients": [
+          "1",
+          "2",
+          "3"
+        ]
+      },
+      "task": "Retrieve the exact derivative for coefficients [1,2,3]"
+    },
+    {
+      "id": "FNL-07",
+      "tool": "recur_rational_integral",
+      "arguments": {
+        "coefficients": [
+          "1",
+          "2",
+          "3"
+        ],
+        "lower": "-2",
+        "upper": "1/3"
+      },
+      "task": "Integrate 1+2x+3x^2 from -2 to 1/3 exactly"
+    },
+    {
+      "id": "FNL-08",
+      "tool": "recur_probability_moments",
+      "arguments": {
+        "values": [
+          "0",
+          "1",
+          "2"
+        ],
+        "weights": [
+          "1/6",
+          "1/2",
+          "1/3"
+        ]
+      },
+      "task": "Compute exact moments for the finite distribution"
+    },
+    {
+      "id": "FNL-09",
+      "tool": "recur_rational_polynomial_interpolate",
+      "arguments": {
+        "nodes": [
+          [
+            "0",
+            "2"
+          ],
+          [
+            "1/2",
+            "13/8"
+          ],
+          [
+            "2",
+            "8"
+          ],
+          [
+            "4",
+            "62"
+          ]
+        ]
+      },
+      "task": "Interpolate the unique rational polynomial through these four nodes"
+    }
+  ],
+  "sha256": "ae4b83d3d92d94c4fd816ad2fd7752c7827ac31b3293c2ecaaa4b5ad17f68560"
+}

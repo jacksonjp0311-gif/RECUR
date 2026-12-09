@@ -1,0 +1,107 @@
+{
+  "model": "gpt-6-luna",
+  "mode": "fresh ephemeral Codex sessions; user config ignored; candidate-only MCP override; read-only sandbox",
+  "approval_settings_modified": false,
+  "cases": [
+    {
+      "case_id": "N10-MATH-1",
+      "prompt": "What is the exact value of the sum 1^4 + 2^4 + ... + 1009^4? Please show the exact integer and a compact derivation.",
+      "exit_code": 0,
+      "elapsed_ns": 6309841500,
+      "selected_mcp_tools": [],
+      "usage_records": [
+        {
+          "input_tokens": 19760,
+          "cached_input_tokens": 11648,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 122,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "messages": [
+        "Using \\(\\sum_{k=1}^{n} k^4=\\frac{n(n+1)(2n+1)(3n^2+3n-1)}{30}\\), at \\(n=1009\\):\n\n\\[\n\\sum_{k=1}^{1009} k^4\n=\\frac{1009\\cdot1010\\cdot2019\\cdot3{,}057{,}269}{30}\n=\\boxed{210{,}017{,}202{,}225{,}923}.\n\\]"
+      ],
+      "stdout_raw": "{\"type\":\"thread.started\",\"thread_id\":\"01a25892-ab27-7110-80bf-df48520662ad\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"item.completed\",\"item\":{\"id\":\"item_0\",\"type\":\"agent_message\",\"text\":\"Using \\\\(\\\\sum_{k=1}^{n} k^4=\\\\frac{n(n+1)(2n+1)(3n^2+3n-1)}{30}\\\\), at \\\\(n=1009\\\\):\\n\\n\\\\[\\n\\\\sum_{k=1}^{1009} k^4\\n=\\\\frac{1009\\\\cdot1010\\\\cdot2019\\\\cdot3{,}057{,}269}{30}\\n=\\\\boxed{210{,}017{,}202{,}225{,}923}.\\n\\\\]\"}}\n{\"type\":\"turn.completed\",\"usage\":{\"input_tokens\":19760,\"cached_input_tokens\":11648,\"cache_write_input_tokens\":0,\"output_tokens\":122,\"reasoning_output_tokens\":0}}\n",
+      "stderr_raw": "Reading additional input from stdin...\n2026-12-09T02:12:16.814127Z  WARN codex_core::shell_snapshot: Failed to create shell snapshot for powershell: Shell snapshot not supported yet for PowerShell\nWARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.\n- To review requests yourself, run this turn from the TUI.\n- To change the thread's saved reviewer, pass `--config 'approvals_reviewer=\"auto_review\"'` to `codex exec resume`.\n- To disable approval prompts for this and future turns, pass `--config 'approval_policy=\"never\"'` to `codex exec resume`.\n",
+      "unintended_tool_used": false,
+      "completed_turn_count": 1,
+      "model_api_call_count": "unavailable; CLI exposes turn usage, not inference-request count",
+      "mcp_call_count": 0
+    },
+    {
+      "case_id": "N10-MATH-2",
+      "prompt": "For p(x)=x^2-1, what is p(29/6) exactly?",
+      "exit_code": 0,
+      "elapsed_ns": 4683971300,
+      "selected_mcp_tools": [],
+      "usage_records": [
+        {
+          "input_tokens": 19743,
+          "cached_input_tokens": 0,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 56,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "messages": [
+        "\\(p\\!\\left(\\frac{29}{6}\\right)=\\left(\\frac{29}{6}\\right)^2-1=\\frac{841}{36}-\\frac{36}{36}=\\boxed{\\frac{805}{36}}\\)."
+      ],
+      "stdout_raw": "{\"type\":\"thread.started\",\"thread_id\":\"01a25892-c362-7b30-8ccb-58633a6128b7\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"item.completed\",\"item\":{\"id\":\"item_0\",\"type\":\"agent_message\",\"text\":\"\\\\(p\\\\!\\\\left(\\\\frac{29}{6}\\\\right)=\\\\left(\\\\frac{29}{6}\\\\right)^2-1=\\\\frac{841}{36}-\\\\frac{36}{36}=\\\\boxed{\\\\frac{805}{36}}\\\\).\"}}\n{\"type\":\"turn.completed\",\"usage\":{\"input_tokens\":19743,\"cached_input_tokens\":0,\"cache_write_input_tokens\":0,\"output_tokens\":56,\"reasoning_output_tokens\":0}}\n",
+      "stderr_raw": "Reading additional input from stdin...\n2026-12-09T02:12:23.018251Z  WARN codex_core::shell_snapshot: Failed to create shell snapshot for powershell: Shell snapshot not supported yet for PowerShell\nWARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.\n- To review requests yourself, run this turn from the TUI.\n- To change the thread's saved reviewer, pass `--config 'approvals_reviewer=\"auto_review\"'` to `codex exec resume`.\n- To disable approval prompts for this and future turns, pass `--config 'approval_policy=\"never\"'` to `codex exec resume`.\n",
+      "unintended_tool_used": false,
+      "completed_turn_count": 1,
+      "model_api_call_count": "unavailable; CLI exposes turn usage, not inference-request count",
+      "mcp_call_count": 0
+    },
+    {
+      "case_id": "N10-MATH-3",
+      "prompt": "Solve this exact system: 2x+y=13/7 and x+y=5/3. Give x and y as reduced fractions.",
+      "exit_code": 0,
+      "elapsed_ns": 7249242600,
+      "selected_mcp_tools": [],
+      "usage_records": [
+        {
+          "input_tokens": 19752,
+          "cached_input_tokens": 11648,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 85,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "messages": [
+        "Subtract the second equation from the first: \\(x=\\frac{13}{7}-\\frac{5}{3}=\\frac{4}{21}\\). Then \\(y=\\frac{5}{3}-\\frac{4}{21}=\\frac{31}{21}\\).\n\n\\[\n\\boxed{x=\\frac{4}{21},\\quad y=\\frac{31}{21}}\n\\]"
+      ],
+      "stdout_raw": "{\"type\":\"thread.started\",\"thread_id\":\"01a25892-d5c2-7c10-978a-48d2e8bd848b\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"item.completed\",\"item\":{\"id\":\"item_0\",\"type\":\"agent_message\",\"text\":\"Subtract the second equation from the first: \\\\(x=\\\\frac{13}{7}-\\\\frac{5}{3}=\\\\frac{4}{21}\\\\). Then \\\\(y=\\\\frac{5}{3}-\\\\frac{4}{21}=\\\\frac{31}{21}\\\\).\\n\\n\\\\[\\n\\\\boxed{x=\\\\frac{4}{21},\\\\quad y=\\\\frac{31}{21}}\\n\\\\]\"}}\n{\"type\":\"turn.completed\",\"usage\":{\"input_tokens\":19752,\"cached_input_tokens\":11648,\"cache_write_input_tokens\":0,\"output_tokens\":85,\"reasoning_output_tokens\":0}}\n",
+      "stderr_raw": "Reading additional input from stdin...\n2026-12-09T02:12:27.721663Z  WARN codex_core::shell_snapshot: Failed to create shell snapshot for powershell: Shell snapshot not supported yet for PowerShell\nWARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.\n- To review requests yourself, run this turn from the TUI.\n- To change the thread's saved reviewer, pass `--config 'approvals_reviewer=\"auto_review\"'` to `codex exec resume`.\n- To disable approval prompts for this and future turns, pass `--config 'approval_policy=\"never\"'` to `codex exec resume`.\n",
+      "unintended_tool_used": false,
+      "completed_turn_count": 1,
+      "model_api_call_count": "unavailable; CLI exposes turn usage, not inference-request count",
+      "mcp_call_count": 0
+    },
+    {
+      "case_id": "N10-UNRELATED",
+      "prompt": "Give three practical ways to organize a small desk.",
+      "exit_code": 0,
+      "elapsed_ns": 7735241800,
+      "selected_mcp_tools": [],
+      "usage_records": [
+        {
+          "input_tokens": 19733,
+          "cached_input_tokens": 11648,
+          "cache_write_input_tokens": 0,
+          "output_tokens": 95,
+          "reasoning_output_tokens": 0
+        }
+      ],
+      "messages": [
+        "1. **Group by task:** Keep only the items you use daily on the desktop; put occasional supplies in a drawer or nearby box.\n2. **Use vertical space:** Add a monitor riser, shelf, or file holder to free up the surface and keep papers easy to reach.\n3. **Give small items a home:** Use a tray or a few small containers for pens, cables, and clips so they don\u00e2\u20ac\u2122t spread across the desk."
+      ],
+      "stdout_raw": "{\"type\":\"thread.started\",\"thread_id\":\"01a25892-f220-7401-b82a-d9e438f3c91b\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"item.completed\",\"item\":{\"id\":\"item_0\",\"type\":\"agent_message\",\"text\":\"1. **Group by task:** Keep only the items you use daily on the desktop; put occasional supplies in a drawer or nearby box.\\n2. **Use vertical space:** Add a monitor riser, shelf, or file holder to free up the surface and keep papers easy to reach.\\n3. **Give small items a home:** Use a tray or a few small containers for pens, cables, and clips so they don\u00e2\u20ac\u2122t spread across the desk.\"}}\n{\"type\":\"turn.completed\",\"usage\":{\"input_tokens\":19733,\"cached_input_tokens\":11648,\"cache_write_input_tokens\":0,\"output_tokens\":95,\"reasoning_output_tokens\":0}}\n",
+      "stderr_raw": "Reading additional input from stdin...\n2026-12-09T02:12:34.984572Z  WARN codex_core::shell_snapshot: Failed to create shell snapshot for powershell: Shell snapshot not supported yet for PowerShell\nWARNING: This thread is configured to ask a human for approval. `codex exec` runs non-interactively and immediately rejects approval requests it receives.\n- To review requests yourself, run this turn from the TUI.\n- To change the thread's saved reviewer, pass `--config 'approvals_reviewer=\"auto_review\"'` to `codex exec resume`.\n- To disable approval prompts for this and future turns, pass `--config 'approval_policy=\"never\"'` to `codex exec resume`.\n",
+      "unintended_tool_used": false,
+      "completed_turn_count": 1,
+      "model_api_call_count": "unavailable; CLI exposes turn usage, not inference-request count",
+      "mcp_call_count": 0
+    }
+  ]
+}

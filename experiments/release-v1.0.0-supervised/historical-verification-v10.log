@@ -1,0 +1,41 @@
+{
+  "v08_manifest": {
+    "files": 36,
+    "mismatches": [],
+    "pass": true
+  },
+  "v09_manifest": {
+    "files": 62,
+    "mismatches": [],
+    "pass": true
+  },
+  "legacy_receipts_verified": 12,
+  "preapproval_honest_misses": 5,
+  "malformed_rejected": true,
+  "branch_initially_identical_to_v08": true,
+  "mixed_panel": {
+    "correct": 9,
+    "receipts": 9,
+    "fresh_process_repeat": true
+  },
+  "fresh_codex": {
+    "correct": 9,
+    "valid_receipts": 9,
+    "revision_matches": 7
+  },
+  "neutral_selection": {
+    "v09_calls": 0,
+    "unrelated_no_calls": true
+  },
+  "live_restoration": {
+    "event_rows_removed": [
+      46,
+      47
+    ],
+    "prior_rows_unchanged": true,
+    "hash_same_since_restoration": true,
+    "byte_restore_unavailable": true
+  },
+  "temp_registration_removed": true,
+  "pass": true
+}

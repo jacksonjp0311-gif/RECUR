@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "test_zip_sha256": "03c407f47fe3157c0739da3edafb9de36990cad476120edbc0c2124249852590",
+  "test_manifest_file_sha256": "702fe59926eb238077552993e328f351f61e5762950e9cc2201cec69f36f6098",
+  "tested_archive_members": 118,
+  "tested_manifest_file_count": 117,
+  "fresh_extract_directory": "runs/clean-install-check-v4",
+  "direct_panel_correct": 9,
+  "direct_panel_total": 9,
+  "receipt_hashes_valid": 9,
+  "active_stored_revisions": 7,
+  "negative_controls_pass": true,
+  "package_verifier_pass": true,
+  "seed_database_unchanged": true,
+  "test_commands": [
+    "python -B run_isolated_panel_v10.py",
+    "python -B verify_panel_v10.py",
+    "python -B run_negative_controls_v10.py",
+    "python -B verify_neutral_v10.py",
+    "python -B verify_package_v10.py"
+  ],
+  "raw_artifacts": [
+    "clean-install-panel-v10-raw.json",
+    "clean-install-exact-v10.json",
+    "clean-install-controls-v10.json",
+    "clean-install-neutral-v10.json",
+    "clean-install-panel-run.log",
+    "clean-install-exact-run.log",
+    "clean-install-controls-run.log",
+    "clean-install-neutral-run.log",
+    "clean-install-package-verifier.log"
+  ],
+  "note": "This qualification occurred before adding this install-result record to the final manifest. Final archive is rechecked separately; runtime/source payload is unchanged."
+}

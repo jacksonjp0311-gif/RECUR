@@ -1,0 +1,37 @@
+[
+  {
+    "id": "F09-01",
+    "event": "initial-empty-temp-test-database",
+    "detail": "A serializer test first queried an empty temporary database and got a miss instead of the fixture-backed expected hit. The test was corrected to copy the isolated approved research DB; production and candidate DBs were not used by the failed test."
+  },
+  {
+    "id": "F09-02",
+    "event": "independent-interpolation-control-harness",
+    "detail": "The first Vandermonde control compared an untrimmed zero cubic coefficient against the canonical quadratic output and failed. The independent exact solver was corrected to remove trailing zero terms; all four nodes and coefficients then verified. The MCP receipt itself was correct."
+  },
+  {
+    "id": "F09-03",
+    "event": "fresh-session-live-server-contamination",
+    "detail": "The first directed Codex qualification selected existing live recur_math for p4 n=173 instead of isolated recur_research_v09. Its exact v2 receipt is preserved. A separately launched fresh Codex session selected the isolated server and passed."
+  },
+  {
+    "id": "F09-04",
+    "event": "live-database-event-side-effect-and-restoration",
+    "detail": "Live Library.query writes event receipts. The contaminated n=173 session and one neutral n=1009 prompt added event rows 46 and 47. Both exact rows were preserved in the v0.9 raw evidence, then only those rows were removed. Formula rows and event rows 1-45 were checked unchanged. No pre-run database file snapshot exists, so byte-for-byte restoration cannot be verified. This remains a HOLD."
+  },
+  {
+    "id": "F09-05",
+    "event": "codex-summary-helper-failures",
+    "detail": "codex_app update_running_summary failed once in the first qualification session and twice in the second. All requested MCP arithmetic calls completed; these helper failures are retained in the raw session records."
+  },
+  {
+    "id": "F09-06",
+    "event": "voluntary-selection-result",
+    "detail": "Three neutral math sessions selected no v0.9 MCP tool. One used legacy live RECUR plus Perci verification; two used Perci only. The unrelated request made no MCP calls. This is a measured negative routing observation, not a correctness failure."
+  },
+  {
+    "id": "F09-07",
+    "event": "PowerShell file hash access denied while live MCP held database handle",
+    "detail": "Get-FileHash could not open the live SQLite file while its MCP process held a handle. A read-only Python SHA-256 recheck succeeded and matched the post-restoration hash. No additional database operation was made."
+  }
+]

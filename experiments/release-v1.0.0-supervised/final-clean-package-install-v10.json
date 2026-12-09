@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "receipt_version": "1.0.0-rc1",
+  "receipt_schema": "recur.math.v3",
+  "tested_zip_sha256": "73c5b5edbcc3018aa163c9c428272ec143543c7d2a0670d4e6e5ca039aa794c7",
+  "tested_manifest_sha256": "e9f6909519294d981a17974e0a81ce6e118fbdfcd97c3dd519708fa30f9c9e76",
+  "tested_manifest_entries": 129,
+  "tested_archive_members": 130,
+  "direct_panel_exact": 9,
+  "direct_panel_total": 9,
+  "valid_v3_hashes": 9,
+  "active_stored_revision_matches": 7,
+  "negative_controls_pass": true,
+  "neutral_verifier_pass": true,
+  "package_verifier_pass": true,
+  "isolated_seed_unchanged": true,
+  "raw_artifacts": [
+    "final-clean-install-panel-v10-raw.json",
+    "final-clean-install-exact-v10.json",
+    "final-clean-install-controls-v10.json",
+    "final-clean-install-neutral-v10.json",
+    "final-clean-install-panel.log",
+    "final-clean-install-exact.log",
+    "final-clean-install-controls.log",
+    "final-clean-install-neutral.log",
+    "final-clean-install-package.log"
+  ],
+  "timestamp_utc": "2026-12-09T02:32:00.021425+00:00",
+  "note": "The clean extracted package used only disposable DB copies. The final ZIP is rebuilt to include this record; code and held-out inputs were unchanged."
+}

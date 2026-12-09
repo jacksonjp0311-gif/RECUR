@@ -1,0 +1,88 @@
+{
+  "cases": [
+    {
+      "case_id": "V10-01",
+      "tool": "recur_power_sum",
+      "exact_control_pass": true,
+      "receipt_v3_hash_pass": true,
+      "active_revision_pass": true,
+      "revision": "626aafbfb9b76f3e5c0883d60c95baa8e87b3dfb8d78d6c5fa2dd486ef7b7f29",
+      "pass": true
+    },
+    {
+      "case_id": "V10-02",
+      "tool": "recur_polynomial",
+      "exact_control_pass": true,
+      "receipt_v3_hash_pass": true,
+      "active_revision_pass": true,
+      "revision": "1c21016ff11f29911aab3725404db146d62de6018615805a291ef4c14de0d1f2",
+      "pass": true
+    },
+    {
+      "case_id": "V10-03",
+      "tool": "recur_linear_solve",
+      "exact_control_pass": true,
+      "receipt_v3_hash_pass": true,
+      "active_revision_pass": true,
+      "revision": "63fee6790c8af4e65f8fb5a4c11dc5db7f6b8934797b78bf50118e3f210781bd",
+      "pass": true
+    },
+    {
+      "case_id": "V10-04",
+      "tool": "recur_sqrt_bound",
+      "exact_control_pass": true,
+      "receipt_v3_hash_pass": true,
+      "active_revision_pass": null,
+      "revision": null,
+      "pass": true
+    },
+    {
+      "case_id": "V10-05",
+      "tool": "recur_statistics",
+      "exact_control_pass": true,
+      "receipt_v3_hash_pass": true,
+      "active_revision_pass": null,
+      "revision": null,
+      "pass": true
+    },
+    {
+      "case_id": "V10-06",
+      "tool": "recur_polynomial_derivative",
+      "exact_control_pass": true,
+      "receipt_v3_hash_pass": true,
+      "active_revision_pass": true,
+      "revision": "f3160b4dda86fa9440f8790c8eb6778d77c80d5e06beeaa2f7d6fdf7818ada4a",
+      "pass": true
+    },
+    {
+      "case_id": "V10-07",
+      "tool": "recur_rational_integral",
+      "exact_control_pass": true,
+      "receipt_v3_hash_pass": true,
+      "active_revision_pass": true,
+      "revision": "03b2b2534535ccc8f5d74384e503ef44e223ece058de9b379bd87c40b85dab18",
+      "pass": true
+    },
+    {
+      "case_id": "V10-08",
+      "tool": "recur_probability_moments",
+      "exact_control_pass": true,
+      "receipt_v3_hash_pass": true,
+      "active_revision_pass": true,
+      "revision": "b70a23d7a26932ab3888801d84927483dd2c707bfb232621f8036de82515ac4f",
+      "pass": true
+    },
+    {
+      "case_id": "V10-09",
+      "tool": "recur_rational_polynomial_interpolate",
+      "exact_control_pass": true,
+      "receipt_v3_hash_pass": true,
+      "active_revision_pass": true,
+      "revision": "17c9cbde5e85a963a2be3c545607c1e74865ceb588fe68d1146107638bc5fa2a",
+      "pass": true
+    }
+  ],
+  "exact_positive_all_nine": true,
+  "v3_hashes_all_valid": true,
+  "all_reported_revisions_active": true
+}

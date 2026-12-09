@@ -1,0 +1,91 @@
+{
+  "panel_id": "RECUR-V09-MIXED-9-TOOL",
+  "cases": [
+    {
+      "case_id": "V09-01",
+      "expected": {
+        "status": "pass",
+        "value": "31442376839"
+      }
+    },
+    {
+      "case_id": "V09-02",
+      "expected": {
+        "status": "pass",
+        "value": "40/9"
+      }
+    },
+    {
+      "case_id": "V09-03",
+      "expected": {
+        "status": "pass",
+        "value": [
+          "-1/12",
+          "11/6"
+        ]
+      }
+    },
+    {
+      "case_id": "V09-04",
+      "expected": {
+        "status": "pass",
+        "width": "0"
+      }
+    },
+    {
+      "case_id": "V09-05",
+      "expected": {
+        "status": "pass",
+        "value": {
+          "count": "3",
+          "mean": "3/2",
+          "population_variance": "2/3",
+          "min": "1/2",
+          "max": "5/2"
+        }
+      }
+    },
+    {
+      "case_id": "V09-06",
+      "expected": {
+        "status": "pass",
+        "derivative": [
+          "2",
+          "6"
+        ]
+      }
+    },
+    {
+      "case_id": "V09-07",
+      "expected": {
+        "status": "pass",
+        "value": "15/2"
+      }
+    },
+    {
+      "case_id": "V09-08",
+      "expected": {
+        "status": "pass",
+        "certificate": {
+          "total_probability": "1",
+          "expectation": "7/6",
+          "second_moment": "11/6",
+          "variance": "17/36",
+          "minimum": "0",
+          "maximum": "2"
+        }
+      }
+    },
+    {
+      "case_id": "V09-09",
+      "expected": {
+        "status": "pass",
+        "coefficients": [
+          "3",
+          "-1",
+          "2"
+        ]
+      }
+    }
+  ]
+}

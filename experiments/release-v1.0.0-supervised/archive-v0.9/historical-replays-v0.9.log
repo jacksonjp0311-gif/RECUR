@@ -1,0 +1,82 @@
+=== experiments\release-candidate-v0.4\replay_lifecycle.py ===
+{"all_pass": true, "queries": 11, "records": 15}
+=== experiments\release-candidate-v0.4\replay_stdio.py ===
+{"calls": 6, "all_pass": true}
+=== experiments\release-candidate-v0.5\replay_cube_lifecycle.py ===
+{"receipts_verified": 14, "revision_links_verified": 4, "query_sums_exact": true, "pass": true}
+=== experiments\release-candidate-v0.5\replay_stdio.py ===
+{"calls_replayed": 8, "all_pass": true}
+=== experiments\release-candidate-v0.6\replay_codex_qualification.py ===
+{"tool_calls": 8, "receipt_hashes_verified": 8, "individual_approval_events": 0, "pass": true}
+=== experiments\release-candidate-v0.7\verify_v07_evidence.py ===
+{
+  "verdict": "PASS",
+  "p4_cross_session_receipts_verified": 24,
+  "p4_independent_exact_controls": 24,
+  "p4_revision_matches_admission": 24,
+  "p4_separate_fresh_process_queries": 2,
+  "interpolation_initial_miss_hash_valid": true,
+  "interpolation_invalid_candidate_rejected": true,
+  "corrected_proposal_hash_valid_pending_human": true,
+  "synthetic_fixture_lifecycle_receipts_verified": 11,
+  "synthetic_fixture_retrievals_independently_solved": 3,
+  "v07_actual_interpolation_approved_records": 0
+}
+=== experiments\release-candidate-v0.8\verify_v08_evidence.py ===
+{
+  "panel_id": "RECUR-V08-RATIONAL-INTERPOLATION-40",
+  "panel_sha256": "dfa82354c6e55bb91b56dd9c17ce6fb3880ddcc01e0a9783c8edebfb62870369",
+  "case_count": 40,
+  "cases_correct": 40,
+  "receipt_hashes_valid": 40,
+  "revision_matches": 40,
+  "degree_counts": {
+    "1": 5,
+    "2": 5,
+    "3": 5,
+    "4": 5,
+    "5": 5,
+    "6": 5,
+    "7": 5,
+    "8": 5
+  },
+  "independent_exact_method": "exact rational Vandermonde Gaussian elimination and exact input substitution, performed outside timed sessions",
+  "sessions": [
+    {
+      "split": "a",
+      "thread_id": "01a25843-698e-7342-9323-e6de90898ea2",
+      "model": "gpt-6.2-sol",
+      "thread_wall_ms": 120539,
+      "calls": 20,
+      "correct": 20,
+      "valid_hashes": 20,
+      "matching_revisions": 20,
+      "median_internal_elapsed_ns": 1152550.0,
+      "median_codex_tool_marker_ms": 2.0,
+      "tokens": "unavailable"
+    },
+    {
+      "split": "b",
+      "thread_id": "01a25843-6c9c-7031-b4fb-68aad2b93d6e",
+      "model": "gpt-6.1-sol",
+      "thread_wall_ms": 137034,
+      "calls": 20,
+      "correct": 20,
+      "valid_hashes": 20,
+      "matching_revisions": 20,
+      "median_internal_elapsed_ns": 1411600.0,
+      "median_codex_tool_marker_ms": 2.0,
+      "tokens": "unavailable"
+    }
+  ],
+  "lifecycle_receipts_hash_valid": 12,
+  "lifecycle_revision_hashes_valid": 4,
+  "lifecycle_status": "PASS",
+  "nine_tool_calls": "PASS; 9 tools each called once, 4 pass and 5 honest miss receipts",
+  "invalid_interpolation_calls": "PASS; duplicate node and malformed rational rejected with JSON-RPC -32602",
+  "spontaneous_selection": "HOLD for RECUR: no RECUR call; Codex selected read-only Perci check_math instead",
+  "unrelated_routing": "PASS; no MCP calls",
+  "v07_historical_package_integrity": "PASS",
+  "v06_historical_package_integrity": "PASS",
+  "final_interpolation_revision": "17c9cbde5e85a963a2be3c545607c1e74865ceb588fe68d1146107638bc5fa2a"
+}
