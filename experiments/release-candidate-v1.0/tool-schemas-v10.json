@@ -1,0 +1,357 @@
+[
+  {
+    "name": "recur_power_sum",
+    "description": "Evaluate a reviewed integer power-sum formula. Returns miss if not present. No external actions.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "power": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 8
+        },
+        "n": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 1000000
+        }
+      },
+      "required": [
+        "power",
+        "n"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "recur_polynomial",
+    "description": "Evaluate a reviewed rational polynomial; miss if not stored.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "coefficients": {
+          "type": "array",
+          "items": {
+            "oneOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "string",
+                "maxLength": 40
+              }
+            ]
+          },
+          "minItems": 1,
+          "maxItems": 17
+        },
+        "x": {
+          "oneOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "string",
+              "maxLength": 40
+            }
+          ]
+        }
+      },
+      "required": [
+        "coefficients",
+        "x"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "recur_linear_solve",
+    "description": "Solve a bounded rational linear system with a reviewed inverse; miss if not stored.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "matrix": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "oneOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "string",
+                  "maxLength": 40
+                }
+              ]
+            },
+            "minItems": 1,
+            "maxItems": 8
+          },
+          "minItems": 1,
+          "maxItems": 8
+        },
+        "rhs": {
+          "type": "array",
+          "items": {
+            "oneOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "string",
+                "maxLength": 40
+              }
+            ]
+          },
+          "minItems": 1,
+          "maxItems": 8
+        }
+      },
+      "required": [
+        "matrix",
+        "rhs"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "recur_sqrt_bound",
+    "description": "Verify a rational square-root interval.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "x": {
+          "oneOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "string",
+              "maxLength": 40
+            }
+          ]
+        },
+        "lo": {
+          "oneOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "string",
+              "maxLength": 40
+            }
+          ]
+        },
+        "hi": {
+          "oneOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "string",
+              "maxLength": 40
+            }
+          ]
+        }
+      },
+      "required": [
+        "x",
+        "lo",
+        "hi"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "recur_statistics",
+    "description": "Compute exact descriptive statistics for up to 1000 rational numbers.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "values": {
+          "type": "array",
+          "items": {
+            "oneOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "string",
+                "maxLength": 40
+              }
+            ]
+          },
+          "minItems": 1,
+          "maxItems": 1000
+        }
+      },
+      "required": [
+        "values"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "recur_polynomial_derivative",
+    "description": "Retrieve a reviewed exact rational derivative certificate; miss if not admitted.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "coefficients": {
+          "type": "array",
+          "items": {
+            "oneOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "string",
+                "maxLength": 40
+              }
+            ]
+          },
+          "minItems": 1,
+          "maxItems": 17
+        }
+      },
+      "required": [
+        "coefficients"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "recur_rational_integral",
+    "description": "Retrieve a reviewed exact antiderivative and integrate between rational endpoints; integrand degree <=15; miss if not admitted.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "coefficients": {
+          "type": "array",
+          "items": {
+            "oneOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "string",
+                "maxLength": 40
+              }
+            ]
+          },
+          "minItems": 1,
+          "maxItems": 16
+        },
+        "lower": {
+          "oneOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "string",
+              "maxLength": 40
+            }
+          ]
+        },
+        "upper": {
+          "oneOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "string",
+              "maxLength": 40
+            }
+          ]
+        }
+      },
+      "required": [
+        "coefficients",
+        "lower",
+        "upper"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "recur_probability_moments",
+    "description": "Retrieve reviewed exact moments of a finite rational distribution of at most 256 entries; miss if not admitted.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "values": {
+          "type": "array",
+          "items": {
+            "oneOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "string",
+                "maxLength": 40
+              }
+            ]
+          },
+          "minItems": 1,
+          "maxItems": 256
+        },
+        "weights": {
+          "type": "array",
+          "items": {
+            "oneOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "string",
+                "maxLength": 40
+              }
+            ]
+          },
+          "minItems": 1,
+          "maxItems": 256
+        }
+      },
+      "required": [
+        "values",
+        "weights"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "recur_rational_polynomial_interpolate",
+    "description": "Retrieve the reviewed bounded exact rational interpolation procedure; honest miss until admitted. Accepts 2..16 distinct rational x,y nodes.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "nodes": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "oneOf": [
+                {
+                  "type": "integer"
+                },
+                {
+                  "type": "string",
+                  "maxLength": 40
+                }
+              ]
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "minItems": 2,
+          "maxItems": 16
+        }
+      },
+      "required": [
+        "nodes"
+      ],
+      "additionalProperties": false
+    }
+  }
+]

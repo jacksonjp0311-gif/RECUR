@@ -1,4 +1,23 @@
 # RECUR
+
+**Reusable Evidence and Computation Under Review**
+
+A CPU-only mathematical memory and verification research system. Verified mathematical procedures can be retained, queried across fresh processes, and revised under explicit human review.
+
+## Current checkpoint: v1.0.0-rc1
+
+- Nine direct MCP tools: PASS (exact answers and verified receipts).
+- Regressions: 39 tests / 305 checks passed in local qualification.
+- Fresh supervised Codex integration: HOLD (interactive trust/approval boundary).
+- Voluntary tool selection and matched computational savings: HOLD.
+
+[Public candidate](experiments/release-candidate-v1.0/README.md) | [Installation](experiments/release-candidate-v1.0/INSTALL.md) | [Evidence](experiments/release-candidate-v1.0/QUALIFICATION_REPORT.md) | [Publication notes](experiments/release-candidate-v1.0/PUBLICATION_NOTES.md)
+
+The candidate is isolated research software, not a live integration or autonomous learning claim. Perci remains separate.
+
+## Historical baseline
+
+# RECUR
 **Reusable Evidence and Computation Under Review**
 
 A CPU-only experimental library for reusable mathematical identities. Developed separately from Perci and PEGASUS. The research question is whether a verified procedure can replace repeated computation without sacrificing correctness.

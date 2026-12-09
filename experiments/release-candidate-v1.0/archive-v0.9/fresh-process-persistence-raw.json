@@ -1,0 +1,182 @@
+{
+  "process": "second new MCP subprocess, after prior panel process ended",
+  "external_wall_ns": 169117600,
+  "rows": [
+    {
+      "schema": "recur.math.v3",
+      "version": "0.9.0-rc1",
+      "operation": "reviewed_power_query",
+      "status": "pass",
+      "power": "4",
+      "n": "173",
+      "value": "31442376839",
+      "revision": "626aafbfb9b76f3e5c0883d60c95baa8e87b3dfb8d78d6c5fa2dd486ef7b7f29",
+      "receipt_sha256": "88c397c7014955261ce4f61c932e45b522e2ac56100aa66fb3c588e0e799bf6c"
+    },
+    {
+      "schema": "recur.math.v3",
+      "version": "0.9.0-rc1",
+      "operation": "polynomial_evaluate",
+      "status": "pass",
+      "coefficients": [
+        "-1",
+        "0",
+        "1"
+      ],
+      "x": "7/3",
+      "value": "40/9",
+      "elapsed_ns": 289400,
+      "revision": "1c21016ff11f29911aab3725404db146d62de6018615805a291ef4c14de0d1f2",
+      "receipt_sha256": "d8b6b98af27f37ad383698c54078629306f4651d35d45bb46db1f82480f23883"
+    },
+    {
+      "schema": "recur.math.v3",
+      "version": "0.9.0-rc1",
+      "operation": "linear_solve",
+      "status": "pass",
+      "matrix": [
+        [
+          "2",
+          "1"
+        ],
+        [
+          "1",
+          "1"
+        ]
+      ],
+      "rhs": [
+        "5/3",
+        "7/4"
+      ],
+      "value": [
+        "-1/12",
+        "11/6"
+      ],
+      "elapsed_ns": 216200,
+      "revision": "63fee6790c8af4e65f8fb5a4c11dc5db7f6b8934797b78bf50118e3f210781bd",
+      "receipt_sha256": "f42b2af0dc8adfba391b5a8302a7686d78d8a3eb5d7fb89089e48d8c1d2aef53"
+    },
+    {
+      "schema": "recur.math.v3",
+      "version": "0.9.0-rc1",
+      "operation": "sqrt_interval",
+      "status": "pass",
+      "x": "225/49",
+      "lower": "15/7",
+      "upper": "15/7",
+      "width": "0",
+      "elapsed_ns": 29100,
+      "receipt_sha256": "1f9190eba34a983be961dd6a9e48e8904c96f3bdcc81ecc9e649af79928a919e"
+    },
+    {
+      "schema": "recur.math.v3",
+      "version": "0.9.0-rc1",
+      "operation": "descriptive_statistics",
+      "status": "pass",
+      "value": {
+        "count": "3",
+        "mean": "3/2",
+        "population_variance": "2/3",
+        "min": "1/2",
+        "max": "5/2"
+      },
+      "elapsed_ns": 51500,
+      "receipt_sha256": "541560a2034a6f55c637def863f024963d2187685652fcbe7903e69a4df383a7"
+    },
+    {
+      "schema": "recur.math.v3",
+      "version": "0.9.0-rc1",
+      "operation": "polynomial_derivative",
+      "status": "pass",
+      "coefficients": [
+        "1",
+        "2",
+        "3"
+      ],
+      "derivative": [
+        "2",
+        "6"
+      ],
+      "revision": "f3160b4dda86fa9440f8790c8eb6778d77c80d5e06beeaa2f7d6fdf7818ada4a",
+      "elapsed_ns": 292700,
+      "receipt_sha256": "81bdceb142c2e7ccb5cfe9f4050a5a3263e395523682f3b140b84c3920634d70"
+    },
+    {
+      "schema": "recur.math.v3",
+      "version": "0.9.0-rc1",
+      "operation": "rational_polynomial_integral",
+      "status": "pass",
+      "coefficients": [
+        "1",
+        "2",
+        "3"
+      ],
+      "lower": "-1/2",
+      "upper": "3/2",
+      "value": "15/2",
+      "revision": "03b2b2534535ccc8f5d74384e503ef44e223ece058de9b379bd87c40b85dab18",
+      "elapsed_ns": 208200,
+      "receipt_sha256": "2fe3fcd079adac73a105698a5ca6f6039615b2463e995cd70b51a2e088b5b05a"
+    },
+    {
+      "schema": "recur.math.v3",
+      "version": "0.9.0-rc1",
+      "operation": "probability_moments",
+      "status": "pass",
+      "values": [
+        "0",
+        "1",
+        "2"
+      ],
+      "weights": [
+        "1/6",
+        "1/2",
+        "1/3"
+      ],
+      "certificate": {
+        "total_probability": "1",
+        "expectation": "7/6",
+        "second_moment": "11/6",
+        "variance": "17/36",
+        "minimum": "0",
+        "maximum": "2"
+      },
+      "revision": "b70a23d7a26932ab3888801d84927483dd2c707bfb232621f8036de82515ac4f",
+      "elapsed_ns": 227300,
+      "receipt_sha256": "cb61c5594bb56d164b968973af2840cc03a08aa6ca54a146ab90c5fcaf642acb"
+    },
+    {
+      "schema": "recur.math.v3",
+      "version": "0.9.0-rc1",
+      "operation": "rational_polynomial_interpolation",
+      "status": "pass",
+      "nodes": [
+        [
+          "0",
+          "3"
+        ],
+        [
+          "1",
+          "4"
+        ],
+        [
+          "2",
+          "9"
+        ],
+        [
+          "-1/2",
+          "4"
+        ]
+      ],
+      "coefficients": [
+        "3",
+        "-1",
+        "2"
+      ],
+      "degree": "2",
+      "revision": "17c9cbde5e85a963a2be3c545607c1e74865ceb588fe68d1146107638bc5fa2a",
+      "elapsed_ns": 458100,
+      "receipt_sha256": "e3fcab7a8e7aaf484b442794b4c1ad2bef00b06c1af9ac1a3f49c27d61484faa"
+    }
+  ]
+}

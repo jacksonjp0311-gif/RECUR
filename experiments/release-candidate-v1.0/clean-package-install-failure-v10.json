@@ -1,0 +1,20 @@
+{
+  "stage": "clean-package-install-attempt-1",
+  "result": "Both packaging defects resolved; final clean extraction passed.",
+  "observed": "Extracted package server failed before MCP initialization: math_mcp_research_v07 imported missing math_mcp_research_v06. Initial negative-control harness also failed to assert nonempty server responses. No live path was configured or accessed.",
+  "resolution": "Removed runtime dependency on historical v0.7 module by freezing the nine public tool schemas in tool-schemas-v10.json and loading them locally; strengthened negative-control assertions.",
+  "time_utc": "2026-12-09T02:19:30.039906+00:00",
+  "preserved_failure": true,
+  "attempts": [
+    {
+      "attempt": 1,
+      "failure": "Extracted server could not import math_mcp_research_v06 through archived v0.7 schema import.",
+      "resolution": "Replaced runtime schema import with local frozen tool-schemas-v10.json."
+    },
+    {
+      "attempt": 2,
+      "failure": "Test suite ran but package verifier could not find package-sha256.json in the extracted ZIP.",
+      "resolution": "Final ZIP builder now adds package-sha256.json as an explicit archive member."
+    }
+  ]
+}

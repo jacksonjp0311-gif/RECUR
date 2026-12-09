@@ -1,0 +1,62 @@
+{
+  "all_pass": true,
+  "checks": [
+    {
+      "kind": "honest-miss",
+      "process_exit": 0,
+      "stderr": "",
+      "rpc": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "{\"schema\": \"recur.math.v3\", \"version\": \"0.9.0-rc1\", \"operation\": \"reviewed_power_query\", \"status\": \"miss\", \"power\": \"7\", \"n\": \"10\", \"value\": null, \"receipt_sha256\": \"3c57830d14f2ed7afddf3d77d3df51957d859cbb204bc828289d79502ee690d2\"}"
+            }
+          ]
+        }
+      },
+      "receipt": {
+        "schema": "recur.math.v3",
+        "version": "0.9.0-rc1",
+        "operation": "reviewed_power_query",
+        "status": "miss",
+        "power": "7",
+        "n": "10",
+        "value": null,
+        "receipt_sha256": "3c57830d14f2ed7afddf3d77d3df51957d859cbb204bc828289d79502ee690d2"
+      },
+      "receipt_hash_valid": true,
+      "pass": true
+    },
+    {
+      "kind": "malformed",
+      "process_exit": 0,
+      "stderr": "",
+      "rpc": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "error": {
+          "code": -32602,
+          "message": "Invalid or unsupported arithmetic query"
+        }
+      },
+      "pass": true
+    },
+    {
+      "kind": "unknown-capability-unrelated-control",
+      "process_exit": 0,
+      "stderr": "",
+      "rpc": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "error": {
+          "code": -32602,
+          "message": "Invalid or unsupported arithmetic query"
+        }
+      },
+      "pass": true
+    }
+  ]
+}

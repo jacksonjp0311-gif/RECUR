@@ -1,0 +1,225 @@
+{
+  "scope": "all misses run in disposable DB clones; clean isolated fixture used for interpolation miss",
+  "calls": [
+    {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "tools/call",
+      "params": {
+        "name": "recur_power_sum",
+        "arguments": {
+          "power": "6",
+          "n": "10"
+        }
+      }
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 2,
+      "method": "tools/call",
+      "params": {
+        "name": "recur_polynomial",
+        "arguments": {
+          "coefficients": [
+            "1",
+            "0",
+            "1"
+          ],
+          "x": "0"
+        }
+      }
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 3,
+      "method": "tools/call",
+      "params": {
+        "name": "recur_linear_solve",
+        "arguments": {
+          "matrix": [
+            [
+              "1",
+              "0"
+            ],
+            [
+              "0",
+              "1"
+            ]
+          ],
+          "rhs": [
+            "3",
+            "4"
+          ]
+        }
+      }
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 4,
+      "method": "tools/call",
+      "params": {
+        "name": "recur_polynomial_derivative",
+        "arguments": {
+          "coefficients": [
+            "0",
+            "0",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 5,
+      "method": "tools/call",
+      "params": {
+        "name": "recur_rational_integral",
+        "arguments": {
+          "coefficients": [
+            "0",
+            "0",
+            "1"
+          ],
+          "lower": "0",
+          "upper": "1"
+        }
+      }
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 6,
+      "method": "tools/call",
+      "params": {
+        "name": "recur_probability_moments",
+        "arguments": {
+          "values": [
+            "1",
+            "2"
+          ],
+          "weights": [
+            "1/2",
+            "1/2"
+          ]
+        }
+      }
+    }
+  ],
+  "receipts": [
+    {
+      "schema": "recur.math.v3",
+      "version": "0.9.0-rc1",
+      "operation": "reviewed_power_query",
+      "status": "miss",
+      "power": "6",
+      "n": "10",
+      "value": null,
+      "receipt_sha256": "540e71d963c3cc8b39e0215c5c242d40feb402948467ae88f050175c4ace6e1d"
+    },
+    {
+      "schema": "recur.math.v3",
+      "version": "0.9.0-rc1",
+      "operation": "polynomial_evaluate",
+      "status": "miss",
+      "coefficients": [
+        "1",
+        "0",
+        "1"
+      ],
+      "x": "0",
+      "value": null,
+      "elapsed_ns": 214100,
+      "receipt_sha256": "8f39b01c81ac2a5b01b3151db0111d5a88cd43f205bd488cbf9f2f78322bbccb"
+    },
+    {
+      "schema": "recur.math.v3",
+      "version": "0.9.0-rc1",
+      "operation": "linear_solve",
+      "status": "miss",
+      "matrix": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "rhs": [
+        "3",
+        "4"
+      ],
+      "value": null,
+      "elapsed_ns": 124300,
+      "receipt_sha256": "07faeeae5157a3f21b1e3ad81edd47b075c671d475d6c5e67343627a7582eb79"
+    },
+    {
+      "schema": "recur.math.v3",
+      "version": "0.9.0-rc1",
+      "operation": "polynomial_derivative",
+      "status": "miss",
+      "coefficients": [
+        "0",
+        "0",
+        "1"
+      ],
+      "derivative": null,
+      "elapsed_ns": 142000,
+      "receipt_sha256": "5e64612ac30f9714dcb33a7558816613a29858aa5ed748b0db5d614d6024cc6a"
+    },
+    {
+      "schema": "recur.math.v3",
+      "version": "0.9.0-rc1",
+      "operation": "rational_polynomial_integral",
+      "status": "miss",
+      "coefficients": [
+        "0",
+        "0",
+        "1"
+      ],
+      "lower": "0",
+      "upper": "1",
+      "value": null,
+      "elapsed_ns": 103900,
+      "receipt_sha256": "46236efd65894699cb6884b05aa4d0e0ee3b408a3869e6096719bade85d4d59d"
+    },
+    {
+      "schema": "recur.math.v3",
+      "version": "0.9.0-rc1",
+      "operation": "probability_moments",
+      "status": "miss",
+      "values": [
+        "1",
+        "2"
+      ],
+      "weights": [
+        "1/2",
+        "1/2"
+      ],
+      "certificate": null,
+      "elapsed_ns": 171900,
+      "receipt_sha256": "909bcfb395722ae8c5335a102fe6d51da9b19ba1cf2ac0036412269d76ef999a"
+    }
+  ],
+  "interpolation_clean_fixture_receipt": {
+    "schema": "recur.math.v3",
+    "version": "0.9.0-rc1",
+    "operation": "rational_polynomial_interpolation",
+    "status": "miss",
+    "nodes": [
+      [
+        "0",
+        "1"
+      ],
+      [
+        "1",
+        "2"
+      ]
+    ],
+    "coefficients": null,
+    "elapsed_ns": 248200,
+    "receipt_sha256": "5cd35d0b516de98f6f982e90f05f00e6eed5f0d9ca80827692d7d0ff21a44b1a"
+  },
+  "all_receipt_hashes_valid": true,
+  "all_expected_misses": true
+}

@@ -1,0 +1,63 @@
+{
+  "panel_id": "RECUR-V10-ISOLATED-9-TOOL-HELDOUT",
+  "answers": {
+    "V10-01": {
+      "value": "1042948666655",
+      "method": "direct sum of k^4 via Python arbitrary-precision integer summation"
+    },
+    "V10-02": {
+      "value": "153/16",
+      "method": "Fraction evaluation of x^2-1 at 13/4"
+    },
+    "V10-03": {
+      "value": [
+        "-73/35",
+        "136/35"
+      ],
+      "method": "exact two-variable determinant/Cramer calculation"
+    },
+    "V10-04": {
+      "value": "21/10",
+      "method": "exact equality (21/10)^2=441/100"
+    },
+    "V10-05": {
+      "count": "4",
+      "mean": "1/2",
+      "population_variance": "53/100",
+      "min": "-3/5",
+      "max": "7/5",
+      "method": "independent Fraction moments"
+    },
+    "V10-06": {
+      "derivative": [
+        "2",
+        "6"
+      ],
+      "method": "coefficient rule d/dx sum a_i x^i = sum i a_i x^(i-1)"
+    },
+    "V10-07": {
+      "value": "15",
+      "method": "exact antiderivative endpoint difference"
+    },
+    "V10-08": {
+      "total_probability": "1",
+      "expectation": "7/6",
+      "second_moment": "11/6",
+      "variance": "17/36",
+      "minimum": "0",
+      "maximum": "2",
+      "method": "direct exact weighted moments"
+    },
+    "V10-09": {
+      "coefficients": [
+        "2",
+        "-1",
+        "0",
+        "1"
+      ],
+      "degree": "3",
+      "method": "verify polynomial x^3-x+2 at every input node"
+    }
+  },
+  "sha256": "a60f26c7b4262a12fd121368448cc1a97bcdc861efcca9193616ea7540739fb1"
+}

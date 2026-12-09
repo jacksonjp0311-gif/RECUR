@@ -1,0 +1,31 @@
+{
+  "panel_id": "RECUR-V09-MIXED-9-TOOL",
+  "panel_sha256": "c2736b85fab60bf56ad495e030f62643276b320b32e481fce7ef803b1fc7ca2e",
+  "valid_cases": 9,
+  "exact_independent_controls_passed": 9,
+  "receipt_v3_hashes_valid": 9,
+  "active_revisions_matching": 7,
+  "admission_receipts_verified": 5,
+  "admission_receipt_hashes_valid": true,
+  "external_submission_to_completed_response_ns": 203159100,
+  "internal_receipt_elapsed_ns_by_operation": {
+    "reviewed_power_query": "not supplied",
+    "polynomial_evaluate": 1000100,
+    "linear_solve": 428400,
+    "sqrt_interval": 34000,
+    "descriptive_statistics": 56100,
+    "polynomial_derivative": 337200,
+    "rational_polynomial_integral": 210700,
+    "probability_moments": 243500,
+    "rational_polynomial_interpolation": 513500
+  },
+  "fresh_process_repeat": {
+    "cases": 9,
+    "receipts_valid": 9,
+    "exact_results_equal": true,
+    "active_revisions_matching": 7,
+    "external_wall_ns": 169117600
+  },
+  "tokens": "unavailable",
+  "verdict": "PASS"
+}

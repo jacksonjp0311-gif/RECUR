@@ -1,0 +1,7 @@
+{
+  "check": "pre-v1.0-change v0.9 manifest",
+  "count": 62,
+  "mismatches": [],
+  "pass": true,
+  "recorded_from_initial_read_only_verification": true
+}

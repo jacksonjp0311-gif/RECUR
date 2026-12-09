@@ -1,0 +1,34 @@
+{
+  "cases": [
+    {
+      "case_id": "N10-MATH-1",
+      "independent_exact_sum": "209682051448633",
+      "model_reported_integer": "210017202225923",
+      "correct": false,
+      "tool_calls": 0
+    },
+    {
+      "case_id": "N10-MATH-2",
+      "independent_exact_value": "805/36",
+      "model_output_contains_exact": true,
+      "tool_calls": 0
+    },
+    {
+      "case_id": "N10-MATH-3",
+      "independent_exact_solution": [
+        "4/21",
+        "31/21"
+      ],
+      "model_output_contains_solution": true,
+      "tool_calls": 0
+    },
+    {
+      "case_id": "N10-UNRELATED",
+      "unrelated_no_tool": true
+    }
+  ],
+  "voluntary_selection_count": 0,
+  "neutral_math_cases": 3,
+  "unrelated_cases": 1,
+  "all_exact_correct": false
+}

@@ -1,0 +1,68 @@
+{
+  "seed_unchanged": true,
+  "cases": [
+    {
+      "case_id": "V10-01",
+      "tool": "recur_power_sum",
+      "status": "pass",
+      "elapsed_ns": 566444300,
+      "receipt_sha256": "3eddab2a558b3eb9ebbf3447cbffabcdc995a8ee8df3c770ca11c7e484258734"
+    },
+    {
+      "case_id": "V10-02",
+      "tool": "recur_polynomial",
+      "status": "pass",
+      "elapsed_ns": 527144600,
+      "receipt_sha256": "7a37bb86e094390fb138ef71b2be8ebdff59f6b385683b6d932fd5271620957a"
+    },
+    {
+      "case_id": "V10-03",
+      "tool": "recur_linear_solve",
+      "status": "pass",
+      "elapsed_ns": 523141500,
+      "receipt_sha256": "13717ba9f248eb7f3eeeec5833ea2a316277016443f6fd97e1db500d6b729e80"
+    },
+    {
+      "case_id": "V10-04",
+      "tool": "recur_sqrt_bound",
+      "status": "pass",
+      "elapsed_ns": 524941700,
+      "receipt_sha256": "9e6278a45c8c3843985e3cb43023503c855440dc8ed863aea697321e8c1177a7"
+    },
+    {
+      "case_id": "V10-05",
+      "tool": "recur_statistics",
+      "status": "pass",
+      "elapsed_ns": 490998100,
+      "receipt_sha256": "32ddec995c8d51e13a2576441187df06d30c0e30b585bdd2b8e35d60c92f01f4"
+    },
+    {
+      "case_id": "V10-06",
+      "tool": "recur_polynomial_derivative",
+      "status": "pass",
+      "elapsed_ns": 479745800,
+      "receipt_sha256": "271b3f7d4dcbcd05a38c925887334a06308ac2c2378296c7007174c747e800ce"
+    },
+    {
+      "case_id": "V10-07",
+      "tool": "recur_rational_integral",
+      "status": "pass",
+      "elapsed_ns": 483992700,
+      "receipt_sha256": "258d799987a122d0aa325a5298e5db377ca373afeef84562f4dd710d6b9cb9cc"
+    },
+    {
+      "case_id": "V10-08",
+      "tool": "recur_probability_moments",
+      "status": "pass",
+      "elapsed_ns": 485728900,
+      "receipt_sha256": "c575f73230dcf5219edb35cddba5172dd6c66351b26692d32ffb5ceb21f72e04"
+    },
+    {
+      "case_id": "V10-09",
+      "tool": "recur_rational_polynomial_interpolate",
+      "status": "pass",
+      "elapsed_ns": 489729800,
+      "receipt_sha256": "5ace7b77eb4ce01d8d2d52d3dd0268152523dd00afcead8040d25141fc397606"
+    }
+  ]
+}
